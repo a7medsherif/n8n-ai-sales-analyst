@@ -7,7 +7,9 @@ data with exactly the same rules as sql/02_metrics.sql:
 
 Periods: last full month = November 2026,
 last two full months = October + November 2026.
-Output: verification/expected_answers.md
+Output: verification/expected_answers.generated.md
+(The committed verification/expected_answers.md holds the recorded agent
+answers and is never written by this script.)
 Run:  python3 verification/compute_expected.py
 """
 
@@ -284,9 +286,11 @@ def main():
         "",
     ]
 
-    path = ROOT / "verification" / "expected_answers.md"
+    path = ROOT / "verification" / "expected_answers.generated.md"
     path.write_text("\n".join(lines), encoding="utf-8")
     print(f"wrote {path}")
+    print("Note: verification/expected_answers.md is the recorded verification "
+          "file and is never overwritten by this script.")
     print(f"Nov 2026: gross={nov['gross']:,} discounts={nov['discount']:,} "
           f"returns={nov['returns']:,} net={nov['net']:,} orders={nov['orders']} "
           f"AOV={nov['aov']:,.2f}")
