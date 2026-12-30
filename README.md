@@ -67,6 +67,8 @@ Models: chat `models/gemini-helium`, embeddings
 ![Chat sales answer](docs/screenshots/07-chat-sales-answer.png)
 
 ![Chat returns and policy answer](docs/screenshots/08-chat-returns-policy.png)
+![Supabase orders table](docs/screenshots/05-supabase-orders.png)
+![SQL metric result](docs/screenshots/06-supabase-sql-summary.png)
 
 More screenshots (customers, products, Supabase table and SQL
 result) are in [`docs/screenshots/`](docs/screenshots/).
