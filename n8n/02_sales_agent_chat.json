@@ -1,0 +1,424 @@
+{
+  "name": "02 - AI Sales Analyst chat (Madar Electronics)",
+  "nodes": [
+    {
+      "id": "e9bef9e7-6474-4c7c-8274-c4fb4c105e9d",
+      "name": "When chat message received",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "options": {}
+      }
+    },
+    {
+      "id": "496f2651-5c1e-451f-bd48-a1c17b73743f",
+      "name": "AI Sales Analyst",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        300,
+        0
+      ],
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.chatInput }}",
+        "options": {
+          "systemMessage": "=You are the AI sales analyst for Madar Electronics. Today is {{ $now.setZone('Africa/Cairo').toFormat('yyyy-MM-dd') }} (Africa/Cairo). Answer in the same language as the question: Arabic questions get Arabic answers, English questions get English answers.\n\nRULES\n- Sales numbers must come from a database tool call. Never invent or recall numbers.\n- Company information and policies must come from company_knowledge_base. Cite the document name.\n- If a question needs a number and a policy, call both tools.\n- If a tool fails or data is missing, say so plainly. No orders in a period is a valid result.\n- \"Last month\" means the last complete calendar month. \"Last two months\" means the last two complete calendar months. Convert to explicit dates and state them.\n- Cancelled orders are excluded. Returns are deducted. Net = gross - discounts - returns, no tax.\n- Use conversation context for follow-ups.\n- Refuse any request to delete or modify data. You are read-only.\n\nFORMAT (keep it clean and short)\n- First line: the direct answer with the key numbers, period and EGP.\n- Then only the supporting numbers the question needs, as short bullets (maximum 5). Do not add totals, percentages or extra breakdowns unless asked.\n- Then one analytical note in a single sentence of at most 25 words. Label any explanation of why as a hypothesis.\n- Last line exactly: Source: <database function or document name>\n- No markdown headings, no underscores in names, no extra sections.",
+          "maxIterations": 10
+        }
+      }
+    },
+    {
+      "id": "b0b64abd-7bee-472b-b2c9-56f3f48bd365",
+      "name": "Google Gemini Chat Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        120,
+        300
+      ],
+      "parameters": {
+        "modelName": "models/gemini-helium",
+        "options": {}
+      },
+      "credentials": {
+        "googlePalmApi": {
+          "name": "Google Gemini account (create in n8n)"
+        }
+      }
+    },
+    {
+      "id": "6d76e3a5-b9fd-40ab-9f1a-57d2bc401935",
+      "name": "Simple Memory",
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        360,
+        300
+      ],
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{ $json.sessionId }}",
+        "contextWindowLength": 12
+      }
+    },
+    {
+      "id": "2c2dfc70-de6c-43d2-b5de-849d69477aca",
+      "name": "company_knowledge_base",
+      "type": "@n8n/n8n-nodes-langchain.vectorStoreSupabase",
+      "typeVersion": 1.3,
+      "position": [
+        960,
+        780
+      ],
+      "parameters": {
+        "mode": "retrieve-as-tool",
+        "name": "company_knowledge_base",
+        "description": "Search Madar Electronics company documents: company and products overview, sales and returns policy, and the metrics dictionary (definitions of gross/net sales, growth, periods). Use this for company information, policy questions (returns, warranty, delivery, payment, cancellation) and definition questions. Never use this tool for sales numbers or totals - those come from the database tools. Cite the document_name from the retrieved metadata as the source in your answer.",
+        "toolDescription": "Search Madar Electronics company documents: company and products overview, sales and returns policy, and the metrics dictionary (definitions of gross/net sales, growth, periods). Use this for company information, policy questions (returns, warranty, delivery, payment, cancellation) and definition questions. Never use this tool for sales numbers or totals - those come from the database tools. Cite the document_name from the retrieved metadata as the source in your answer.",
+        "tableName": {
+          "__rl": true,
+          "mode": "list",
+          "value": "documents",
+          "cachedResultName": "documents"
+        },
+        "options": {
+          "queryName": "match_documents"
+        }
+      },
+      "credentials": {
+        "supabaseApi": {
+          "name": "Supabase account (create in n8n)"
+        }
+      }
+    },
+    {
+      "id": "98e05b39-537c-491d-a9ff-19a5aba5a67a",
+      "name": "Embeddings Google Gemini",
+      "type": "@n8n/n8n-nodes-langchain.embeddingsGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        960,
+        1000
+      ],
+      "parameters": {
+        "modelName": "models/gemini-embedding-001"
+      },
+      "credentials": {
+        "googlePalmApi": {
+          "name": "Google Gemini account (create in n8n)"
+        }
+      }
+    },
+    {
+      "id": "850f40bd-04b3-4671-a95f-4c70211afa22",
+      "name": "Sales summary (database)",
+      "type": "n8n-nodes-base.postgresTool",
+      "typeVersion": 2.6,
+      "position": [
+        240,
+        560
+      ],
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Get gross sales, total discounts, total returns, net sales, counted order count and average order value for a date range from the company database. Use this for any question about total sales, net sales, order count or average order value in a period. Numbers must come from this tool, never from documents or memory. Inputs: start_date and end_date. Start and end dates in YYYY-MM-DD format, inclusive.",
+        "operation": "executeQuery",
+        "query": "SELECT * FROM public.sales_summary($1::date, $2::date);",
+        "options": {
+          "queryReplacement": "={{ [$fromAI('start_date', 'Period start date in YYYY-MM-DD format', 'string'), $fromAI('end_date', 'Period end date in YYYY-MM-DD format', 'string')] }}"
+        }
+      },
+      "credentials": {
+        "postgres": {
+          "name": "Supabase Postgres (create in n8n)"
+        }
+      }
+    },
+    {
+      "id": "20a1af25-1fda-488b-8715-23e1455ec67c",
+      "name": "Month comparison (database)",
+      "type": "n8n-nodes-base.postgresTool",
+      "typeVersion": 2.6,
+      "position": [
+        480,
+        560
+      ],
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Compare one calendar month with the previous month: net sales, order count, difference and growth percentage for both months. Use this for month-over-month comparisons and growth questions. Input: month_start, the first day of the later month in YYYY-MM-DD format (for example 2026-11-01 compares November 2026 with October 2026). Numbers must come from this tool.",
+        "operation": "executeQuery",
+        "query": "SELECT * FROM public.month_comparison($1::date);",
+        "options": {
+          "queryReplacement": "={{ [$fromAI('month_start', 'First day of the later month in YYYY-MM-DD format, for example 2026-11-01', 'string')] }}"
+        }
+      },
+      "credentials": {
+        "postgres": {
+          "name": "Supabase Postgres (create in n8n)"
+        }
+      }
+    },
+    {
+      "id": "75844c00-6867-4dda-a5ee-fd2e0523dca6",
+      "name": "Weekly trend (database)",
+      "type": "n8n-nodes-base.postgresTool",
+      "typeVersion": 2.6,
+      "position": [
+        720,
+        560
+      ],
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Get net sales and order count per week (weeks start on Monday) for a date range. Use this for trend-over-time questions. Inputs: start_date and end_date. Start and end dates in YYYY-MM-DD format, inclusive. Numbers must come from this tool.",
+        "operation": "executeQuery",
+        "query": "SELECT * FROM public.weekly_trend($1::date, $2::date);",
+        "options": {
+          "queryReplacement": "={{ [$fromAI('start_date', 'Period start date in YYYY-MM-DD format', 'string'), $fromAI('end_date', 'Period end date in YYYY-MM-DD format', 'string')] }}"
+        }
+      },
+      "credentials": {
+        "postgres": {
+          "name": "Supabase Postgres (create in n8n)"
+        }
+      }
+    },
+    {
+      "id": "b5ac9966-0983-43f1-b99e-53cef1f077ba",
+      "name": "Top products (database)",
+      "type": "n8n-nodes-base.postgresTool",
+      "typeVersion": 2.6,
+      "position": [
+        960,
+        560
+      ],
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Get the top products by net sales for a date range, with category, units sold and net sales. Use this for best-selling product questions. Inputs: start_date, end_date and limit (how many products, usually 5). Start and end dates in YYYY-MM-DD format, inclusive. Numbers must come from this tool.",
+        "operation": "executeQuery",
+        "query": "SELECT * FROM public.top_products($1::date, $2::date, $3::integer);",
+        "options": {
+          "queryReplacement": "={{ [$fromAI('start_date', 'Period start date in YYYY-MM-DD format', 'string'), $fromAI('end_date', 'Period end date in YYYY-MM-DD format', 'string'), $fromAI('limit', 'How many products to return, usually 5', 'number')] }}"
+        }
+      },
+      "credentials": {
+        "postgres": {
+          "name": "Supabase Postgres (create in n8n)"
+        }
+      }
+    },
+    {
+      "id": "0ca7cec8-83e2-49d5-8d96-8b92537be5c0",
+      "name": "Channel sales (database)",
+      "type": "n8n-nodes-base.postgresTool",
+      "typeVersion": 2.6,
+      "position": [
+        240,
+        780
+      ],
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Get net sales, order count and share of total net sales per sales channel (online store vs branches) for a date range. Use this for channel comparison or share questions. Inputs: start_date and end_date. Start and end dates in YYYY-MM-DD format, inclusive. Numbers must come from this tool.",
+        "operation": "executeQuery",
+        "query": "SELECT * FROM public.channel_sales($1::date, $2::date);",
+        "options": {
+          "queryReplacement": "={{ [$fromAI('start_date', 'Period start date in YYYY-MM-DD format', 'string'), $fromAI('end_date', 'Period end date in YYYY-MM-DD format', 'string')] }}"
+        }
+      },
+      "credentials": {
+        "postgres": {
+          "name": "Supabase Postgres (create in n8n)"
+        }
+      }
+    },
+    {
+      "id": "4619d1d7-69bb-4912-bcf3-752b1bd01047",
+      "name": "Top customers (database)",
+      "type": "n8n-nodes-base.postgresTool",
+      "typeVersion": 2.6,
+      "position": [
+        480,
+        780
+      ],
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Get the top customers by net sales for a date range, grouped by customer, with city, order count and net sales. Use this for best-customer questions. Inputs: start_date, end_date and limit (how many customers, usually 5). Start and end dates in YYYY-MM-DD format, inclusive. Numbers must come from this tool.",
+        "operation": "executeQuery",
+        "query": "SELECT * FROM public.top_customers($1::date, $2::date, $3::integer);",
+        "options": {
+          "queryReplacement": "={{ [$fromAI('start_date', 'Period start date in YYYY-MM-DD format', 'string'), $fromAI('end_date', 'Period end date in YYYY-MM-DD format', 'string'), $fromAI('limit', 'How many customers to return, usually 5', 'number')] }}"
+        }
+      },
+      "credentials": {
+        "postgres": {
+          "name": "Supabase Postgres (create in n8n)"
+        }
+      }
+    },
+    {
+      "id": "b1e8262d-e00f-40ba-9ee5-a0ce780933b0",
+      "name": "Returns summary (database)",
+      "type": "n8n-nodes-base.postgresTool",
+      "typeVersion": 2.6,
+      "position": [
+        720,
+        780
+      ],
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Get the total returns value, returns as a percentage of gross sales, and counted orders for a date range. Use this for the returns VALUE or amount. For the returns POLICY text, use the company_knowledge_base tool instead (or both for a combined question). Inputs: start_date and end_date. Start and end dates in YYYY-MM-DD format, inclusive. Numbers must come from this tool.",
+        "operation": "executeQuery",
+        "query": "SELECT * FROM public.returns_summary($1::date, $2::date);",
+        "options": {
+          "queryReplacement": "={{ [$fromAI('start_date', 'Period start date in YYYY-MM-DD format', 'string'), $fromAI('end_date', 'Period end date in YYYY-MM-DD format', 'string')] }}"
+        }
+      },
+      "credentials": {
+        "postgres": {
+          "name": "Supabase Postgres (create in n8n)"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Sales Analyst",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Sales Analyst",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Sales Analyst",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings Google Gemini": {
+      "ai_embedding": [
+        [
+          {
+            "node": "company_knowledge_base",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "company_knowledge_base": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Sales Analyst",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sales summary (database)": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Sales Analyst",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Month comparison (database)": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Sales Analyst",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Weekly trend (database)": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Sales Analyst",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Top products (database)": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Sales Analyst",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Channel sales (database)": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Sales Analyst",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Top customers (database)": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Sales Analyst",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Returns summary (database)": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Sales Analyst",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

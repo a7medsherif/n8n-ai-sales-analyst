@@ -1,0 +1,8428 @@
+{
+ "customers": [
+  {
+   "id": 1,
+   "full_name": "Ahmed Rashad",
+   "city": "Tanta",
+   "email": "customer001@example.com",
+   "phone": "01000000001"
+  },
+  {
+   "id": 2,
+   "full_name": "Sameh Hassan",
+   "city": "Zagazig",
+   "email": "customer002@example.com",
+   "phone": "01000000002"
+  },
+  {
+   "id": 3,
+   "full_name": "Mariam Zaki",
+   "city": "Mansoura",
+   "email": "customer003@example.com",
+   "phone": "01000000003"
+  },
+  {
+   "id": 4,
+   "full_name": "Hesham Mansour",
+   "city": "Ismailia",
+   "email": "customer004@example.com",
+   "phone": "01000000004"
+  },
+  {
+   "id": 5,
+   "full_name": "Nadia Naggar",
+   "city": "Ismailia",
+   "email": "customer005@example.com",
+   "phone": "01000000005"
+  },
+  {
+   "id": 6,
+   "full_name": "Tarek Abdel Rahman",
+   "city": "Cairo",
+   "email": "customer006@example.com",
+   "phone": "01000000006"
+  },
+  {
+   "id": 7,
+   "full_name": "Ahmed Abdel Rahman",
+   "city": "Ismailia",
+   "email": "customer007@example.com",
+   "phone": "01000000007"
+  },
+  {
+   "id": 8,
+   "full_name": "Amr Ali",
+   "city": "Cairo",
+   "email": "customer008@example.com",
+   "phone": "01000000008"
+  },
+  {
+   "id": 9,
+   "full_name": "Omar Osman",
+   "city": "Cairo",
+   "email": "customer009@example.com",
+   "phone": "01000000009"
+  },
+  {
+   "id": 10,
+   "full_name": "Hesham Habib",
+   "city": "Assiut",
+   "email": "customer010@example.com",
+   "phone": "01000000010"
+  },
+  {
+   "id": 11,
+   "full_name": "Mona Hassan",
+   "city": "Assiut",
+   "email": "customer011@example.com",
+   "phone": "01000000011"
+  },
+  {
+   "id": 12,
+   "full_name": "Mariam Osman",
+   "city": "Tanta",
+   "email": "customer012@example.com",
+   "phone": "01000000012"
+  },
+  {
+   "id": 13,
+   "full_name": "Karim Hassan",
+   "city": "Mansoura",
+   "email": "customer013@example.com",
+   "phone": "01000000013"
+  },
+  {
+   "id": 14,
+   "full_name": "Heba Rashad",
+   "city": "Mansoura",
+   "email": "customer014@example.com",
+   "phone": "01000000014"
+  },
+  {
+   "id": 15,
+   "full_name": "Amr Osman",
+   "city": "Cairo",
+   "email": "customer015@example.com",
+   "phone": "01000000015"
+  },
+  {
+   "id": 16,
+   "full_name": "Esraa Zaki",
+   "city": "Assiut",
+   "email": "customer016@example.com",
+   "phone": "01000000016"
+  },
+  {
+   "id": 17,
+   "full_name": "Hesham Rashad",
+   "city": "Tanta",
+   "email": "customer017@example.com",
+   "phone": "01000000017"
+  },
+  {
+   "id": 18,
+   "full_name": "Karim Rashad",
+   "city": "Assiut",
+   "email": "customer018@example.com",
+   "phone": "01000000018"
+  },
+  {
+   "id": 19,
+   "full_name": "Nourhan Rashad",
+   "city": "Assiut",
+   "email": "customer019@example.com",
+   "phone": "01000000019"
+  },
+  {
+   "id": 20,
+   "full_name": "Mona Mansour",
+   "city": "Tanta",
+   "email": "customer020@example.com",
+   "phone": "01000000020"
+  },
+  {
+   "id": 21,
+   "full_name": "Hossam Badawy",
+   "city": "Cairo",
+   "email": "customer021@example.com",
+   "phone": "01000000021"
+  },
+  {
+   "id": 22,
+   "full_name": "Tarek Habib",
+   "city": "Mansoura",
+   "email": "customer022@example.com",
+   "phone": "01000000022"
+  },
+  {
+   "id": 23,
+   "full_name": "Hesham El Shazly",
+   "city": "Mansoura",
+   "email": "customer023@example.com",
+   "phone": "01000000023"
+  },
+  {
+   "id": 24,
+   "full_name": "Mostafa Ibrahim",
+   "city": "Tanta",
+   "email": "customer024@example.com",
+   "phone": "01000000024"
+  },
+  {
+   "id": 25,
+   "full_name": "Dina Zaki",
+   "city": "Ismailia",
+   "email": "customer025@example.com",
+   "phone": "01000000025"
+  },
+  {
+   "id": 26,
+   "full_name": "Mona El Naggar",
+   "city": "Assiut",
+   "email": "customer026@example.com",
+   "phone": "01000000026"
+  },
+  {
+   "id": 27,
+   "full_name": "Mahmoud Mansour",
+   "city": "Alexandria",
+   "email": "customer027@example.com",
+   "phone": "01000000027"
+  },
+  {
+   "id": 28,
+   "full_name": "Mariam Badawy",
+   "city": "Giza",
+   "email": "customer028@example.com",
+   "phone": "01000000028"
+  },
+  {
+   "id": 29,
+   "full_name": "Amr El Shazly",
+   "city": "Zagazig",
+   "email": "customer029@example.com",
+   "phone": "01000000029"
+  },
+  {
+   "id": 30,
+   "full_name": "Esraa Osman",
+   "city": "Assiut",
+   "email": "customer030@example.com",
+   "phone": "01000000030"
+  },
+  {
+   "id": 31,
+   "full_name": "Mona Badawy",
+   "city": "Assiut",
+   "email": "customer031@example.com",
+   "phone": "01000000031"
+  },
+  {
+   "id": 32,
+   "full_name": "Ahmed Zaki",
+   "city": "Mansoura",
+   "email": "customer032@example.com",
+   "phone": "01000000032"
+  },
+  {
+   "id": 33,
+   "full_name": "Fatma El Sayed",
+   "city": "Cairo",
+   "email": "customer033@example.com",
+   "phone": "01000000033"
+  },
+  {
+   "id": 34,
+   "full_name": "Fatma Rashad",
+   "city": "Zagazig",
+   "email": "customer034@example.com",
+   "phone": "01000000034"
+  },
+  {
+   "id": 35,
+   "full_name": "Nadia Hassan",
+   "city": "Zagazig",
+   "email": "customer035@example.com",
+   "phone": "01000000035"
+  },
+  {
+   "id": 36,
+   "full_name": "Asmaa Habib",
+   "city": "Alexandria",
+   "email": "customer036@example.com",
+   "phone": "01000000036"
+  },
+  {
+   "id": 37,
+   "full_name": "Heba El Shazly",
+   "city": "Mansoura",
+   "email": "customer037@example.com",
+   "phone": "01000000037"
+  },
+  {
+   "id": 38,
+   "full_name": "Ahmed Hassan",
+   "city": "Giza",
+   "email": "customer038@example.com",
+   "phone": "01000000038"
+  },
+  {
+   "id": 39,
+   "full_name": "Esraa Farhat",
+   "city": "Mansoura",
+   "email": "customer039@example.com",
+   "phone": "01000000039"
+  },
+  {
+   "id": 40,
+   "full_name": "Nadia Mansour",
+   "city": "Giza",
+   "email": "customer040@example.com",
+   "phone": "01000000040"
+  },
+  {
+   "id": 41,
+   "full_name": "Tarek Badawy",
+   "city": "Assiut",
+   "email": "customer041@example.com",
+   "phone": "01000000041"
+  },
+  {
+   "id": 42,
+   "full_name": "Salma Salama",
+   "city": "Cairo",
+   "email": "customer042@example.com",
+   "phone": "01000000042"
+  },
+  {
+   "id": 43,
+   "full_name": "Walid Hassan",
+   "city": "Mansoura",
+   "email": "customer043@example.com",
+   "phone": "01000000043"
+  },
+  {
+   "id": 44,
+   "full_name": "Nadia Osman",
+   "city": "Giza",
+   "email": "customer044@example.com",
+   "phone": "01000000044"
+  },
+  {
+   "id": 45,
+   "full_name": "Mostafa El Shazly",
+   "city": "Zagazig",
+   "email": "customer045@example.com",
+   "phone": "01000000045"
+  },
+  {
+   "id": 46,
+   "full_name": "Mostafa Farhat",
+   "city": "Mansoura",
+   "email": "customer046@example.com",
+   "phone": "01000000046"
+  },
+  {
+   "id": 47,
+   "full_name": "Nourhan Ali",
+   "city": "Tanta",
+   "email": "customer047@example.com",
+   "phone": "01000000047"
+  },
+  {
+   "id": 48,
+   "full_name": "Sherif Osman",
+   "city": "Mansoura",
+   "email": "customer048@example.com",
+   "phone": "01000000048"
+  },
+  {
+   "id": 49,
+   "full_name": "Mahmoud El Shazly",
+   "city": "Assiut",
+   "email": "customer049@example.com",
+   "phone": "01000000049"
+  },
+  {
+   "id": 50,
+   "full_name": "Sherif Ali",
+   "city": "Alexandria",
+   "email": "customer050@example.com",
+   "phone": "01000000050"
+  },
+  {
+   "id": 51,
+   "full_name": "Amr Abdel Rahman",
+   "city": "Alexandria",
+   "email": "customer051@example.com",
+   "phone": "01000000051"
+  },
+  {
+   "id": 52,
+   "full_name": "Asmaa Farhat",
+   "city": "Mansoura",
+   "email": "customer052@example.com",
+   "phone": "01000000052"
+  },
+  {
+   "id": 53,
+   "full_name": "Reem Rashad",
+   "city": "Zagazig",
+   "email": "customer053@example.com",
+   "phone": "01000000053"
+  },
+  {
+   "id": 54,
+   "full_name": "Sara El Sayed",
+   "city": "Giza",
+   "email": "customer054@example.com",
+   "phone": "01000000054"
+  },
+  {
+   "id": 55,
+   "full_name": "Omar Rashad",
+   "city": "Alexandria",
+   "email": "customer055@example.com",
+   "phone": "01000000055"
+  },
+  {
+   "id": 56,
+   "full_name": "Mahmoud Ali",
+   "city": "Assiut",
+   "email": "customer056@example.com",
+   "phone": "01000000056"
+  },
+  {
+   "id": 57,
+   "full_name": "Sara Osman",
+   "city": "Ismailia",
+   "email": "customer057@example.com",
+   "phone": "01000000057"
+  },
+  {
+   "id": 58,
+   "full_name": "Sara Zaki",
+   "city": "Zagazig",
+   "email": "customer058@example.com",
+   "phone": "01000000058"
+  },
+  {
+   "id": 59,
+   "full_name": "Reem Osman",
+   "city": "Assiut",
+   "email": "customer059@example.com",
+   "phone": "01000000059"
+  },
+  {
+   "id": 60,
+   "full_name": "Esraa Ibrahim",
+   "city": "Assiut",
+   "email": "customer060@example.com",
+   "phone": "01000000060"
+  }
+ ],
+ "products": [
+  {
+   "id": 1,
+   "sku": "MOB-001",
+   "name": "Samsung Galaxy A55",
+   "category": "Mobiles",
+   "current_price": 18999
+  },
+  {
+   "id": 2,
+   "sku": "MOB-002",
+   "name": "Redmi Note 13",
+   "category": "Mobiles",
+   "current_price": 9499
+  },
+  {
+   "id": 3,
+   "sku": "MOB-003",
+   "name": "iPhone 15",
+   "category": "Mobiles",
+   "current_price": 44999
+  },
+  {
+   "id": 4,
+   "sku": "MOB-004",
+   "name": "Oppo Reno 11",
+   "category": "Mobiles",
+   "current_price": 13499
+  },
+  {
+   "id": 5,
+   "sku": "LAP-001",
+   "name": "Lenovo IdeaPad 3 Laptop",
+   "category": "Laptops",
+   "current_price": 26499
+  },
+  {
+   "id": 6,
+   "sku": "LAP-002",
+   "name": "HP Pavilion 15 Laptop",
+   "category": "Laptops",
+   "current_price": 32999
+  },
+  {
+   "id": 7,
+   "sku": "LAP-003",
+   "name": "Apple MacBook Air M2",
+   "category": "Laptops",
+   "current_price": 54999
+  },
+  {
+   "id": 8,
+   "sku": "LAP-004",
+   "name": "Dell Inspiron 3530 Laptop",
+   "category": "Laptops",
+   "current_price": 23999
+  },
+  {
+   "id": 9,
+   "sku": "TV-001",
+   "name": "Samsung 55-inch 4K TV",
+   "category": "TVs",
+   "current_price": 27999
+  },
+  {
+   "id": 10,
+   "sku": "TV-002",
+   "name": "LG 43-inch TV",
+   "category": "TVs",
+   "current_price": 17499
+  },
+  {
+   "id": 11,
+   "sku": "TV-003",
+   "name": "Tornado 32-inch TV",
+   "category": "TVs",
+   "current_price": 8999
+  },
+  {
+   "id": 12,
+   "sku": "HOM-001",
+   "name": "Sharp 16 cu ft Refrigerator",
+   "category": "Home Appliances",
+   "current_price": 38999
+  },
+  {
+   "id": 13,
+   "sku": "HOM-002",
+   "name": "LG 9 kg Washing Machine",
+   "category": "Home Appliances",
+   "current_price": 27499
+  },
+  {
+   "id": 14,
+   "sku": "HOM-003",
+   "name": "Carrier 1.5 HP Air Conditioner",
+   "category": "Home Appliances",
+   "current_price": 31999
+  },
+  {
+   "id": 15,
+   "sku": "HOM-004",
+   "name": "Samsung 28L Microwave",
+   "category": "Home Appliances",
+   "current_price": 7499
+  },
+  {
+   "id": 16,
+   "sku": "AUD-001",
+   "name": "Sony WH-1000XM5 Headphones",
+   "category": "Audio",
+   "current_price": 12499
+  },
+  {
+   "id": 17,
+   "sku": "AUD-002",
+   "name": "AirPods Pro",
+   "category": "Audio",
+   "current_price": 10999
+  },
+  {
+   "id": 18,
+   "sku": "AUD-003",
+   "name": "JBL Flip 6 Speaker",
+   "category": "Audio",
+   "current_price": 5499
+  },
+  {
+   "id": 19,
+   "sku": "ACC-001",
+   "name": "65W Fast Charger",
+   "category": "Accessories",
+   "current_price": 899
+  },
+  {
+   "id": 20,
+   "sku": "ACC-002",
+   "name": "Phone Protective Case",
+   "category": "Accessories",
+   "current_price": 349
+  },
+  {
+   "id": 21,
+   "sku": "ACC-003",
+   "name": "Braided USB-C Cable",
+   "category": "Accessories",
+   "current_price": 449
+  },
+  {
+   "id": 22,
+   "sku": "ACC-004",
+   "name": "Logitech Wireless Mouse",
+   "category": "Accessories",
+   "current_price": 1299
+  },
+  {
+   "id": 23,
+   "sku": "ACC-005",
+   "name": "RGB Mechanical Keyboard",
+   "category": "Accessories",
+   "current_price": 2499
+  },
+  {
+   "id": 24,
+   "sku": "ACC-006",
+   "name": "1TB External Hard Drive",
+   "category": "Accessories",
+   "current_price": 3199
+  }
+ ],
+ "orders": [
+  {
+   "id": 1,
+   "customer_id": 14,
+   "order_date": "2026-09-05 19:25:00+02",
+   "order_day": "2026-09-05",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 2,
+   "customer_id": 54,
+   "order_date": "2026-09-01 21:35:00+02",
+   "order_day": "2026-09-01",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 3,
+   "customer_id": 35,
+   "order_date": "2026-09-24 20:30:00+02",
+   "order_day": "2026-09-24",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 4,
+   "customer_id": 57,
+   "order_date": "2026-09-30 10:15:00+02",
+   "order_day": "2026-09-30",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 5,
+   "customer_id": 59,
+   "order_date": "2026-09-04 16:15:00+02",
+   "order_day": "2026-09-04",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 6,
+   "customer_id": 50,
+   "order_date": "2026-09-11 17:20:00+02",
+   "order_day": "2026-09-11",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 7,
+   "customer_id": 47,
+   "order_date": "2026-09-22 20:55:00+02",
+   "order_day": "2026-09-22",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 8,
+   "customer_id": 32,
+   "order_date": "2026-09-23 16:40:00+02",
+   "order_day": "2026-09-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 9,
+   "customer_id": 12,
+   "order_date": "2026-09-22 18:55:00+02",
+   "order_day": "2026-09-22",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 10,
+   "customer_id": 35,
+   "order_date": "2026-09-30 15:00:00+02",
+   "order_day": "2026-09-30",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 11,
+   "customer_id": 29,
+   "order_date": "2026-09-22 16:15:00+02",
+   "order_day": "2026-09-22",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 12,
+   "customer_id": 19,
+   "order_date": "2026-09-08 12:40:00+02",
+   "order_day": "2026-09-08",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 13,
+   "customer_id": 20,
+   "order_date": "2026-09-16 16:50:00+02",
+   "order_day": "2026-09-16",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 14,
+   "customer_id": 40,
+   "order_date": "2026-09-13 11:05:00+02",
+   "order_day": "2026-09-13",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 15,
+   "customer_id": 44,
+   "order_date": "2026-09-07 16:45:00+02",
+   "order_day": "2026-09-07",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 16,
+   "customer_id": 41,
+   "order_date": "2026-09-28 17:15:00+02",
+   "order_day": "2026-09-28",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 17,
+   "customer_id": 13,
+   "order_date": "2026-09-05 21:30:00+02",
+   "order_day": "2026-09-05",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 18,
+   "customer_id": 55,
+   "order_date": "2026-09-19 12:45:00+02",
+   "order_day": "2026-09-19",
+   "status": "cancelled",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 19,
+   "customer_id": 2,
+   "order_date": "2026-09-24 11:35:00+02",
+   "order_day": "2026-09-24",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 20,
+   "customer_id": 25,
+   "order_date": "2026-09-28 12:45:00+02",
+   "order_day": "2026-09-28",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 21,
+   "customer_id": 38,
+   "order_date": "2026-09-16 17:45:00+02",
+   "order_day": "2026-09-16",
+   "status": "cancelled",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 22,
+   "customer_id": 33,
+   "order_date": "2026-09-23 10:10:00+02",
+   "order_day": "2026-09-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 23,
+   "customer_id": 18,
+   "order_date": "2026-09-24 11:35:00+02",
+   "order_day": "2026-09-24",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 24,
+   "customer_id": 47,
+   "order_date": "2026-09-14 14:05:00+02",
+   "order_day": "2026-09-14",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 25,
+   "customer_id": 31,
+   "order_date": "2026-09-13 18:10:00+02",
+   "order_day": "2026-09-13",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 26,
+   "customer_id": 38,
+   "order_date": "2026-09-21 18:25:00+02",
+   "order_day": "2026-09-21",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 27,
+   "customer_id": 13,
+   "order_date": "2026-09-21 13:50:00+02",
+   "order_day": "2026-09-21",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 28,
+   "customer_id": 53,
+   "order_date": "2026-09-15 11:00:00+02",
+   "order_day": "2026-09-15",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 29,
+   "customer_id": 36,
+   "order_date": "2026-09-15 18:55:00+02",
+   "order_day": "2026-09-15",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 30,
+   "customer_id": 11,
+   "order_date": "2026-09-12 13:55:00+02",
+   "order_day": "2026-09-12",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 31,
+   "customer_id": 2,
+   "order_date": "2026-09-08 19:40:00+02",
+   "order_day": "2026-09-08",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 32,
+   "customer_id": 6,
+   "order_date": "2026-09-06 21:40:00+02",
+   "order_day": "2026-09-06",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 33,
+   "customer_id": 13,
+   "order_date": "2026-09-26 11:55:00+02",
+   "order_day": "2026-09-26",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 34,
+   "customer_id": 51,
+   "order_date": "2026-09-12 20:30:00+02",
+   "order_day": "2026-09-12",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 35,
+   "customer_id": 41,
+   "order_date": "2026-09-10 12:50:00+02",
+   "order_day": "2026-09-10",
+   "status": "cancelled",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 36,
+   "customer_id": 46,
+   "order_date": "2026-09-24 15:25:00+02",
+   "order_day": "2026-09-24",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 37,
+   "customer_id": 10,
+   "order_date": "2026-09-10 20:15:00+02",
+   "order_day": "2026-09-10",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 38,
+   "customer_id": 14,
+   "order_date": "2026-09-15 20:45:00+02",
+   "order_day": "2026-09-15",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 39,
+   "customer_id": 3,
+   "order_date": "2026-09-05 22:30:00+02",
+   "order_day": "2026-09-05",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 40,
+   "customer_id": 57,
+   "order_date": "2026-09-10 11:55:00+02",
+   "order_day": "2026-09-10",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 41,
+   "customer_id": 48,
+   "order_date": "2026-09-13 09:20:00+02",
+   "order_day": "2026-09-13",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 42,
+   "customer_id": 25,
+   "order_date": "2026-09-02 09:40:00+02",
+   "order_day": "2026-09-02",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 43,
+   "customer_id": 12,
+   "order_date": "2026-09-11 21:00:00+02",
+   "order_day": "2026-09-11",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 44,
+   "customer_id": 47,
+   "order_date": "2026-09-09 19:20:00+02",
+   "order_day": "2026-09-09",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 45,
+   "customer_id": 21,
+   "order_date": "2026-09-30 15:00:00+02",
+   "order_day": "2026-09-30",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 46,
+   "customer_id": 28,
+   "order_date": "2026-09-14 09:10:00+02",
+   "order_day": "2026-09-14",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 47,
+   "customer_id": 15,
+   "order_date": "2026-09-23 21:35:00+02",
+   "order_day": "2026-09-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 48,
+   "customer_id": 22,
+   "order_date": "2026-09-02 14:55:00+02",
+   "order_day": "2026-09-02",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 49,
+   "customer_id": 2,
+   "order_date": "2026-09-01 20:25:00+02",
+   "order_day": "2026-09-01",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 50,
+   "customer_id": 7,
+   "order_date": "2026-09-24 16:30:00+02",
+   "order_day": "2026-09-24",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 51,
+   "customer_id": 21,
+   "order_date": "2026-09-24 12:45:00+02",
+   "order_day": "2026-09-24",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 52,
+   "customer_id": 34,
+   "order_date": "2026-09-13 18:15:00+02",
+   "order_day": "2026-09-13",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 53,
+   "customer_id": 57,
+   "order_date": "2026-09-06 18:10:00+02",
+   "order_day": "2026-09-06",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 54,
+   "customer_id": 17,
+   "order_date": "2026-09-12 17:10:00+02",
+   "order_day": "2026-09-12",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 55,
+   "customer_id": 11,
+   "order_date": "2026-09-15 22:30:00+02",
+   "order_day": "2026-09-15",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 56,
+   "customer_id": 27,
+   "order_date": "2026-09-25 22:20:00+02",
+   "order_day": "2026-09-25",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 57,
+   "customer_id": 36,
+   "order_date": "2026-09-22 20:10:00+02",
+   "order_day": "2026-09-22",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 58,
+   "customer_id": 60,
+   "order_date": "2026-09-24 20:15:00+02",
+   "order_day": "2026-09-24",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 59,
+   "customer_id": 39,
+   "order_date": "2026-09-19 13:00:00+02",
+   "order_day": "2026-09-19",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 60,
+   "customer_id": 39,
+   "order_date": "2026-09-13 16:10:00+02",
+   "order_day": "2026-09-13",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 61,
+   "customer_id": 47,
+   "order_date": "2026-09-29 11:50:00+02",
+   "order_day": "2026-09-29",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 62,
+   "customer_id": 37,
+   "order_date": "2026-09-26 21:40:00+02",
+   "order_day": "2026-09-26",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 63,
+   "customer_id": 57,
+   "order_date": "2026-09-21 11:25:00+02",
+   "order_day": "2026-09-21",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 64,
+   "customer_id": 53,
+   "order_date": "2026-09-23 17:05:00+02",
+   "order_day": "2026-09-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 65,
+   "customer_id": 32,
+   "order_date": "2026-09-09 17:30:00+02",
+   "order_day": "2026-09-09",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 66,
+   "customer_id": 21,
+   "order_date": "2026-09-10 14:25:00+02",
+   "order_day": "2026-09-10",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 67,
+   "customer_id": 32,
+   "order_date": "2026-09-04 13:55:00+02",
+   "order_day": "2026-09-04",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 68,
+   "customer_id": 42,
+   "order_date": "2026-09-23 13:40:00+02",
+   "order_day": "2026-09-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 69,
+   "customer_id": 59,
+   "order_date": "2026-09-02 21:05:00+02",
+   "order_day": "2026-09-02",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 70,
+   "customer_id": 50,
+   "order_date": "2026-09-09 18:05:00+02",
+   "order_day": "2026-09-09",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 71,
+   "customer_id": 22,
+   "order_date": "2026-09-12 18:05:00+02",
+   "order_day": "2026-09-12",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 72,
+   "customer_id": 10,
+   "order_date": "2026-09-13 12:30:00+02",
+   "order_day": "2026-09-13",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 73,
+   "customer_id": 56,
+   "order_date": "2026-09-17 20:25:00+02",
+   "order_day": "2026-09-17",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 74,
+   "customer_id": 5,
+   "order_date": "2026-09-10 19:35:00+02",
+   "order_day": "2026-09-10",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 75,
+   "customer_id": 43,
+   "order_date": "2026-09-26 09:15:00+02",
+   "order_day": "2026-09-26",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 76,
+   "customer_id": 7,
+   "order_date": "2026-09-09 14:50:00+02",
+   "order_day": "2026-09-09",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 77,
+   "customer_id": 55,
+   "order_date": "2026-09-28 14:40:00+02",
+   "order_day": "2026-09-28",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 78,
+   "customer_id": 48,
+   "order_date": "2026-09-29 11:35:00+02",
+   "order_day": "2026-09-29",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 79,
+   "customer_id": 58,
+   "order_date": "2026-09-24 12:20:00+02",
+   "order_day": "2026-09-24",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 80,
+   "customer_id": 1,
+   "order_date": "2026-09-09 10:20:00+02",
+   "order_day": "2026-09-09",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 81,
+   "customer_id": 1,
+   "order_date": "2026-09-04 13:20:00+02",
+   "order_day": "2026-09-04",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 82,
+   "customer_id": 20,
+   "order_date": "2026-09-29 11:15:00+02",
+   "order_day": "2026-09-29",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 83,
+   "customer_id": 60,
+   "order_date": "2026-09-22 16:20:00+02",
+   "order_day": "2026-09-22",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 84,
+   "customer_id": 18,
+   "order_date": "2026-09-23 10:50:00+02",
+   "order_day": "2026-09-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 85,
+   "customer_id": 29,
+   "order_date": "2026-09-20 18:00:00+02",
+   "order_day": "2026-09-20",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 86,
+   "customer_id": 15,
+   "order_date": "2026-09-13 20:05:00+02",
+   "order_day": "2026-09-13",
+   "status": "cancelled",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 87,
+   "customer_id": 44,
+   "order_date": "2026-09-15 14:40:00+02",
+   "order_day": "2026-09-15",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 88,
+   "customer_id": 22,
+   "order_date": "2026-09-21 09:50:00+02",
+   "order_day": "2026-09-21",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 89,
+   "customer_id": 33,
+   "order_date": "2026-09-09 18:30:00+02",
+   "order_day": "2026-09-09",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 90,
+   "customer_id": 49,
+   "order_date": "2026-09-15 15:40:00+02",
+   "order_day": "2026-09-15",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 91,
+   "customer_id": 5,
+   "order_date": "2026-09-14 14:20:00+02",
+   "order_day": "2026-09-14",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 92,
+   "customer_id": 22,
+   "order_date": "2026-09-26 21:05:00+02",
+   "order_day": "2026-09-26",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 93,
+   "customer_id": 11,
+   "order_date": "2026-09-22 09:15:00+02",
+   "order_day": "2026-09-22",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 94,
+   "customer_id": 45,
+   "order_date": "2026-09-14 21:40:00+02",
+   "order_day": "2026-09-14",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 95,
+   "customer_id": 54,
+   "order_date": "2026-09-12 21:35:00+02",
+   "order_day": "2026-09-12",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 96,
+   "customer_id": 20,
+   "order_date": "2026-09-22 12:40:00+02",
+   "order_day": "2026-09-22",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 97,
+   "customer_id": 1,
+   "order_date": "2026-09-01 17:25:00+02",
+   "order_day": "2026-09-01",
+   "status": "cancelled",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 98,
+   "customer_id": 31,
+   "order_date": "2026-09-18 09:55:00+02",
+   "order_day": "2026-09-18",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 99,
+   "customer_id": 44,
+   "order_date": "2026-09-13 19:15:00+02",
+   "order_day": "2026-09-13",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 100,
+   "customer_id": 27,
+   "order_date": "2026-09-04 18:20:00+02",
+   "order_day": "2026-09-04",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 101,
+   "customer_id": 53,
+   "order_date": "2026-09-25 16:15:00+02",
+   "order_day": "2026-09-25",
+   "status": "cancelled",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 102,
+   "customer_id": 33,
+   "order_date": "2026-09-08 17:20:00+02",
+   "order_day": "2026-09-08",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 103,
+   "customer_id": 20,
+   "order_date": "2026-10-25 19:20:00+02",
+   "order_day": "2026-10-25",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 104,
+   "customer_id": 6,
+   "order_date": "2026-10-14 12:05:00+02",
+   "order_day": "2026-10-14",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 105,
+   "customer_id": 5,
+   "order_date": "2026-10-08 15:45:00+02",
+   "order_day": "2026-10-08",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 106,
+   "customer_id": 35,
+   "order_date": "2026-10-18 21:05:00+02",
+   "order_day": "2026-10-18",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 107,
+   "customer_id": 57,
+   "order_date": "2026-10-31 20:15:00+02",
+   "order_day": "2026-10-31",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 108,
+   "customer_id": 44,
+   "order_date": "2026-10-06 20:45:00+02",
+   "order_day": "2026-10-06",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 109,
+   "customer_id": 19,
+   "order_date": "2026-10-21 11:50:00+02",
+   "order_day": "2026-10-21",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 110,
+   "customer_id": 36,
+   "order_date": "2026-10-17 10:20:00+02",
+   "order_day": "2026-10-17",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 111,
+   "customer_id": 51,
+   "order_date": "2026-10-10 11:45:00+02",
+   "order_day": "2026-10-10",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 112,
+   "customer_id": 9,
+   "order_date": "2026-10-26 13:50:00+02",
+   "order_day": "2026-10-26",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 113,
+   "customer_id": 39,
+   "order_date": "2026-10-17 09:30:00+02",
+   "order_day": "2026-10-17",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 114,
+   "customer_id": 1,
+   "order_date": "2026-10-23 18:10:00+02",
+   "order_day": "2026-10-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 115,
+   "customer_id": 37,
+   "order_date": "2026-10-31 09:50:00+02",
+   "order_day": "2026-10-31",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 116,
+   "customer_id": 45,
+   "order_date": "2026-10-31 11:15:00+02",
+   "order_day": "2026-10-31",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 117,
+   "customer_id": 30,
+   "order_date": "2026-10-22 11:45:00+02",
+   "order_day": "2026-10-22",
+   "status": "cancelled",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 118,
+   "customer_id": 36,
+   "order_date": "2026-10-14 18:40:00+02",
+   "order_day": "2026-10-14",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 119,
+   "customer_id": 51,
+   "order_date": "2026-10-28 21:55:00+02",
+   "order_day": "2026-10-28",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 120,
+   "customer_id": 52,
+   "order_date": "2026-10-22 18:20:00+02",
+   "order_day": "2026-10-22",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 121,
+   "customer_id": 21,
+   "order_date": "2026-10-17 21:45:00+02",
+   "order_day": "2026-10-17",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 122,
+   "customer_id": 26,
+   "order_date": "2026-10-19 19:00:00+02",
+   "order_day": "2026-10-19",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 123,
+   "customer_id": 42,
+   "order_date": "2026-10-17 18:20:00+02",
+   "order_day": "2026-10-17",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 124,
+   "customer_id": 34,
+   "order_date": "2026-10-29 16:55:00+02",
+   "order_day": "2026-10-29",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 125,
+   "customer_id": 31,
+   "order_date": "2026-10-04 11:55:00+02",
+   "order_day": "2026-10-04",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 126,
+   "customer_id": 5,
+   "order_date": "2026-10-30 14:55:00+02",
+   "order_day": "2026-10-30",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 127,
+   "customer_id": 5,
+   "order_date": "2026-10-24 16:40:00+02",
+   "order_day": "2026-10-24",
+   "status": "cancelled",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 128,
+   "customer_id": 58,
+   "order_date": "2026-10-18 18:00:00+02",
+   "order_day": "2026-10-18",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 129,
+   "customer_id": 43,
+   "order_date": "2026-10-11 12:15:00+02",
+   "order_day": "2026-10-11",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 130,
+   "customer_id": 5,
+   "order_date": "2026-10-17 16:35:00+02",
+   "order_day": "2026-10-17",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 131,
+   "customer_id": 7,
+   "order_date": "2026-10-28 16:15:00+02",
+   "order_day": "2026-10-28",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 132,
+   "customer_id": 34,
+   "order_date": "2026-10-10 22:35:00+02",
+   "order_day": "2026-10-10",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 133,
+   "customer_id": 21,
+   "order_date": "2026-10-23 18:40:00+02",
+   "order_day": "2026-10-23",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 134,
+   "customer_id": 34,
+   "order_date": "2026-10-10 18:55:00+02",
+   "order_day": "2026-10-10",
+   "status": "cancelled",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 135,
+   "customer_id": 47,
+   "order_date": "2026-10-04 21:40:00+02",
+   "order_day": "2026-10-04",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 136,
+   "customer_id": 8,
+   "order_date": "2026-10-24 17:00:00+02",
+   "order_day": "2026-10-24",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 137,
+   "customer_id": 22,
+   "order_date": "2026-10-10 11:20:00+02",
+   "order_day": "2026-10-10",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 138,
+   "customer_id": 16,
+   "order_date": "2026-10-17 09:45:00+02",
+   "order_day": "2026-10-17",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 139,
+   "customer_id": 30,
+   "order_date": "2026-10-19 18:40:00+02",
+   "order_day": "2026-10-19",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 140,
+   "customer_id": 29,
+   "order_date": "2026-10-25 20:45:00+02",
+   "order_day": "2026-10-25",
+   "status": "cancelled",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 141,
+   "customer_id": 40,
+   "order_date": "2026-10-16 19:55:00+02",
+   "order_day": "2026-10-16",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 142,
+   "customer_id": 17,
+   "order_date": "2026-10-23 14:15:00+02",
+   "order_day": "2026-10-23",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 143,
+   "customer_id": 56,
+   "order_date": "2026-10-02 20:10:00+02",
+   "order_day": "2026-10-02",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 144,
+   "customer_id": 19,
+   "order_date": "2026-10-26 16:40:00+02",
+   "order_day": "2026-10-26",
+   "status": "cancelled",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 145,
+   "customer_id": 33,
+   "order_date": "2026-10-07 17:40:00+02",
+   "order_day": "2026-10-07",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 146,
+   "customer_id": 28,
+   "order_date": "2026-10-29 12:40:00+02",
+   "order_day": "2026-10-29",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 147,
+   "customer_id": 46,
+   "order_date": "2026-10-20 09:05:00+02",
+   "order_day": "2026-10-20",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 148,
+   "customer_id": 48,
+   "order_date": "2026-10-09 11:00:00+02",
+   "order_day": "2026-10-09",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 149,
+   "customer_id": 26,
+   "order_date": "2026-10-16 09:20:00+02",
+   "order_day": "2026-10-16",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 150,
+   "customer_id": 60,
+   "order_date": "2026-10-14 18:10:00+02",
+   "order_day": "2026-10-14",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 151,
+   "customer_id": 43,
+   "order_date": "2026-10-29 20:40:00+02",
+   "order_day": "2026-10-29",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 152,
+   "customer_id": 9,
+   "order_date": "2026-10-24 17:00:00+02",
+   "order_day": "2026-10-24",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 153,
+   "customer_id": 41,
+   "order_date": "2026-10-24 10:00:00+02",
+   "order_day": "2026-10-24",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 154,
+   "customer_id": 9,
+   "order_date": "2026-10-26 09:40:00+02",
+   "order_day": "2026-10-26",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 155,
+   "customer_id": 56,
+   "order_date": "2026-10-15 12:05:00+02",
+   "order_day": "2026-10-15",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 156,
+   "customer_id": 19,
+   "order_date": "2026-10-13 13:55:00+02",
+   "order_day": "2026-10-13",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 157,
+   "customer_id": 55,
+   "order_date": "2026-10-31 09:45:00+02",
+   "order_day": "2026-10-31",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 158,
+   "customer_id": 51,
+   "order_date": "2026-10-19 21:05:00+02",
+   "order_day": "2026-10-19",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 159,
+   "customer_id": 28,
+   "order_date": "2026-10-17 19:10:00+02",
+   "order_day": "2026-10-17",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 160,
+   "customer_id": 37,
+   "order_date": "2026-10-06 12:10:00+02",
+   "order_day": "2026-10-06",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 161,
+   "customer_id": 29,
+   "order_date": "2026-10-17 15:30:00+02",
+   "order_day": "2026-10-17",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 162,
+   "customer_id": 4,
+   "order_date": "2026-10-13 20:30:00+02",
+   "order_day": "2026-10-13",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 163,
+   "customer_id": 31,
+   "order_date": "2026-10-05 19:30:00+02",
+   "order_day": "2026-10-05",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 164,
+   "customer_id": 15,
+   "order_date": "2026-10-04 13:10:00+02",
+   "order_day": "2026-10-04",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 165,
+   "customer_id": 44,
+   "order_date": "2026-10-12 12:40:00+02",
+   "order_day": "2026-10-12",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 166,
+   "customer_id": 44,
+   "order_date": "2026-10-08 17:10:00+02",
+   "order_day": "2026-10-08",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 167,
+   "customer_id": 34,
+   "order_date": "2026-10-02 11:45:00+02",
+   "order_day": "2026-10-02",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 168,
+   "customer_id": 39,
+   "order_date": "2026-10-23 15:35:00+02",
+   "order_day": "2026-10-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 169,
+   "customer_id": 15,
+   "order_date": "2026-10-14 15:40:00+02",
+   "order_day": "2026-10-14",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 170,
+   "customer_id": 45,
+   "order_date": "2026-10-05 22:55:00+02",
+   "order_day": "2026-10-05",
+   "status": "cancelled",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 171,
+   "customer_id": 42,
+   "order_date": "2026-10-24 10:10:00+02",
+   "order_day": "2026-10-24",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 172,
+   "customer_id": 10,
+   "order_date": "2026-10-31 10:30:00+02",
+   "order_day": "2026-10-31",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 173,
+   "customer_id": 21,
+   "order_date": "2026-10-07 13:05:00+02",
+   "order_day": "2026-10-07",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 174,
+   "customer_id": 1,
+   "order_date": "2026-10-31 22:20:00+02",
+   "order_day": "2026-10-31",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 175,
+   "customer_id": 33,
+   "order_date": "2026-10-20 15:45:00+02",
+   "order_day": "2026-10-20",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 176,
+   "customer_id": 4,
+   "order_date": "2026-10-19 11:40:00+02",
+   "order_day": "2026-10-19",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 177,
+   "customer_id": 23,
+   "order_date": "2026-10-06 10:15:00+02",
+   "order_day": "2026-10-06",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 178,
+   "customer_id": 41,
+   "order_date": "2026-10-09 18:15:00+02",
+   "order_day": "2026-10-09",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 179,
+   "customer_id": 8,
+   "order_date": "2026-10-23 15:35:00+02",
+   "order_day": "2026-10-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 180,
+   "customer_id": 57,
+   "order_date": "2026-10-02 12:25:00+02",
+   "order_day": "2026-10-02",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 181,
+   "customer_id": 43,
+   "order_date": "2026-10-15 14:30:00+02",
+   "order_day": "2026-10-15",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 182,
+   "customer_id": 31,
+   "order_date": "2026-10-29 09:00:00+02",
+   "order_day": "2026-10-29",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 183,
+   "customer_id": 48,
+   "order_date": "2026-10-19 11:25:00+02",
+   "order_day": "2026-10-19",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 184,
+   "customer_id": 37,
+   "order_date": "2026-10-26 12:55:00+02",
+   "order_day": "2026-10-26",
+   "status": "cancelled",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 185,
+   "customer_id": 35,
+   "order_date": "2026-10-07 15:40:00+02",
+   "order_day": "2026-10-07",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 186,
+   "customer_id": 58,
+   "order_date": "2026-10-24 16:25:00+02",
+   "order_day": "2026-10-24",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 187,
+   "customer_id": 5,
+   "order_date": "2026-10-15 16:25:00+02",
+   "order_day": "2026-10-15",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 188,
+   "customer_id": 56,
+   "order_date": "2026-10-31 12:55:00+02",
+   "order_day": "2026-10-31",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 189,
+   "customer_id": 33,
+   "order_date": "2026-10-31 22:00:00+02",
+   "order_day": "2026-10-31",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 190,
+   "customer_id": 57,
+   "order_date": "2026-10-24 18:25:00+02",
+   "order_day": "2026-10-24",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 191,
+   "customer_id": 55,
+   "order_date": "2026-10-23 18:40:00+02",
+   "order_day": "2026-10-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 192,
+   "customer_id": 52,
+   "order_date": "2026-10-27 22:10:00+02",
+   "order_day": "2026-10-27",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 193,
+   "customer_id": 25,
+   "order_date": "2026-10-30 09:50:00+02",
+   "order_day": "2026-10-30",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 194,
+   "customer_id": 47,
+   "order_date": "2026-10-12 11:20:00+02",
+   "order_day": "2026-10-12",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 195,
+   "customer_id": 53,
+   "order_date": "2026-10-24 09:15:00+02",
+   "order_day": "2026-10-24",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 196,
+   "customer_id": 50,
+   "order_date": "2026-10-10 13:30:00+02",
+   "order_day": "2026-10-10",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 197,
+   "customer_id": 52,
+   "order_date": "2026-10-10 10:00:00+02",
+   "order_day": "2026-10-10",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 198,
+   "customer_id": 47,
+   "order_date": "2026-10-22 21:50:00+02",
+   "order_day": "2026-10-22",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 199,
+   "customer_id": 53,
+   "order_date": "2026-10-15 10:00:00+02",
+   "order_day": "2026-10-15",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 200,
+   "customer_id": 16,
+   "order_date": "2026-10-07 19:00:00+02",
+   "order_day": "2026-10-07",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 201,
+   "customer_id": 5,
+   "order_date": "2026-10-18 11:25:00+02",
+   "order_day": "2026-10-18",
+   "status": "cancelled",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 202,
+   "customer_id": 33,
+   "order_date": "2026-10-19 17:45:00+02",
+   "order_day": "2026-10-19",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 203,
+   "customer_id": 56,
+   "order_date": "2026-10-27 13:25:00+02",
+   "order_day": "2026-10-27",
+   "status": "cancelled",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 204,
+   "customer_id": 22,
+   "order_date": "2026-10-04 11:35:00+02",
+   "order_day": "2026-10-04",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 205,
+   "customer_id": 33,
+   "order_date": "2026-10-14 13:15:00+02",
+   "order_day": "2026-10-14",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 206,
+   "customer_id": 18,
+   "order_date": "2026-10-31 17:50:00+02",
+   "order_day": "2026-10-31",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 207,
+   "customer_id": 21,
+   "order_date": "2026-10-03 13:00:00+02",
+   "order_day": "2026-10-03",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 208,
+   "customer_id": 8,
+   "order_date": "2026-10-17 19:00:00+02",
+   "order_day": "2026-10-17",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 209,
+   "customer_id": 37,
+   "order_date": "2026-10-15 15:05:00+02",
+   "order_day": "2026-10-15",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 210,
+   "customer_id": 24,
+   "order_date": "2026-10-15 17:35:00+02",
+   "order_day": "2026-10-15",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 211,
+   "customer_id": 20,
+   "order_date": "2026-10-30 16:25:00+02",
+   "order_day": "2026-10-30",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 212,
+   "customer_id": 45,
+   "order_date": "2026-10-23 19:00:00+02",
+   "order_day": "2026-10-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 213,
+   "customer_id": 44,
+   "order_date": "2026-10-05 13:15:00+02",
+   "order_day": "2026-10-05",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 214,
+   "customer_id": 53,
+   "order_date": "2026-10-26 20:20:00+02",
+   "order_day": "2026-10-26",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 215,
+   "customer_id": 13,
+   "order_date": "2026-10-10 09:40:00+02",
+   "order_day": "2026-10-10",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 216,
+   "customer_id": 34,
+   "order_date": "2026-10-23 10:15:00+02",
+   "order_day": "2026-10-23",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 217,
+   "customer_id": 30,
+   "order_date": "2026-11-11 16:45:00+02",
+   "order_day": "2026-11-11",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 218,
+   "customer_id": 30,
+   "order_date": "2026-11-06 13:05:00+02",
+   "order_day": "2026-11-06",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 219,
+   "customer_id": 9,
+   "order_date": "2026-11-14 09:10:00+02",
+   "order_day": "2026-11-14",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 220,
+   "customer_id": 8,
+   "order_date": "2026-11-29 22:15:00+02",
+   "order_day": "2026-11-29",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 221,
+   "customer_id": 20,
+   "order_date": "2026-11-10 09:45:00+02",
+   "order_day": "2026-11-10",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 222,
+   "customer_id": 60,
+   "order_date": "2026-11-02 16:00:00+02",
+   "order_day": "2026-11-02",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 223,
+   "customer_id": 49,
+   "order_date": "2026-11-23 13:25:00+02",
+   "order_day": "2026-11-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 224,
+   "customer_id": 58,
+   "order_date": "2026-11-03 09:10:00+02",
+   "order_day": "2026-11-03",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 225,
+   "customer_id": 36,
+   "order_date": "2026-11-05 13:30:00+02",
+   "order_day": "2026-11-05",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 226,
+   "customer_id": 44,
+   "order_date": "2026-11-02 17:40:00+02",
+   "order_day": "2026-11-02",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 227,
+   "customer_id": 53,
+   "order_date": "2026-11-12 14:35:00+02",
+   "order_day": "2026-11-12",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 228,
+   "customer_id": 55,
+   "order_date": "2026-11-30 10:05:00+02",
+   "order_day": "2026-11-30",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 229,
+   "customer_id": 33,
+   "order_date": "2026-11-28 18:40:00+02",
+   "order_day": "2026-11-28",
+   "status": "cancelled",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 230,
+   "customer_id": 42,
+   "order_date": "2026-11-20 17:10:00+02",
+   "order_day": "2026-11-20",
+   "status": "cancelled",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 231,
+   "customer_id": 21,
+   "order_date": "2026-11-09 18:10:00+02",
+   "order_day": "2026-11-09",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 232,
+   "customer_id": 10,
+   "order_date": "2026-11-06 18:50:00+02",
+   "order_day": "2026-11-06",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 233,
+   "customer_id": 42,
+   "order_date": "2026-11-22 09:35:00+02",
+   "order_day": "2026-11-22",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 234,
+   "customer_id": 40,
+   "order_date": "2026-11-01 19:05:00+02",
+   "order_day": "2026-11-01",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 235,
+   "customer_id": 35,
+   "order_date": "2026-11-24 11:25:00+02",
+   "order_day": "2026-11-24",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 236,
+   "customer_id": 1,
+   "order_date": "2026-11-28 14:05:00+02",
+   "order_day": "2026-11-28",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 237,
+   "customer_id": 48,
+   "order_date": "2026-11-25 20:55:00+02",
+   "order_day": "2026-11-25",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 238,
+   "customer_id": 52,
+   "order_date": "2026-11-18 21:15:00+02",
+   "order_day": "2026-11-18",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 239,
+   "customer_id": 46,
+   "order_date": "2026-11-06 16:10:00+02",
+   "order_day": "2026-11-06",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 240,
+   "customer_id": 21,
+   "order_date": "2026-11-24 20:55:00+02",
+   "order_day": "2026-11-24",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 241,
+   "customer_id": 20,
+   "order_date": "2026-11-22 12:00:00+02",
+   "order_day": "2026-11-22",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 242,
+   "customer_id": 48,
+   "order_date": "2026-11-02 11:50:00+02",
+   "order_day": "2026-11-02",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 243,
+   "customer_id": 2,
+   "order_date": "2026-11-30 18:50:00+02",
+   "order_day": "2026-11-30",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 244,
+   "customer_id": 45,
+   "order_date": "2026-11-21 19:00:00+02",
+   "order_day": "2026-11-21",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 245,
+   "customer_id": 19,
+   "order_date": "2026-11-18 15:30:00+02",
+   "order_day": "2026-11-18",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 246,
+   "customer_id": 30,
+   "order_date": "2026-11-19 16:50:00+02",
+   "order_day": "2026-11-19",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 247,
+   "customer_id": 14,
+   "order_date": "2026-11-17 13:25:00+02",
+   "order_day": "2026-11-17",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 248,
+   "customer_id": 38,
+   "order_date": "2026-11-24 11:50:00+02",
+   "order_day": "2026-11-24",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 249,
+   "customer_id": 37,
+   "order_date": "2026-11-04 15:40:00+02",
+   "order_day": "2026-11-04",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 250,
+   "customer_id": 17,
+   "order_date": "2026-11-27 16:20:00+02",
+   "order_day": "2026-11-27",
+   "status": "cancelled",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 251,
+   "customer_id": 48,
+   "order_date": "2026-11-07 11:15:00+02",
+   "order_day": "2026-11-07",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 252,
+   "customer_id": 12,
+   "order_date": "2026-11-28 22:05:00+02",
+   "order_day": "2026-11-28",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 253,
+   "customer_id": 57,
+   "order_date": "2026-11-12 14:40:00+02",
+   "order_day": "2026-11-12",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 254,
+   "customer_id": 58,
+   "order_date": "2026-11-03 21:15:00+02",
+   "order_day": "2026-11-03",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 255,
+   "customer_id": 49,
+   "order_date": "2026-11-23 14:20:00+02",
+   "order_day": "2026-11-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 256,
+   "customer_id": 5,
+   "order_date": "2026-11-01 19:50:00+02",
+   "order_day": "2026-11-01",
+   "status": "cancelled",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 257,
+   "customer_id": 46,
+   "order_date": "2026-11-27 20:05:00+02",
+   "order_day": "2026-11-27",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 258,
+   "customer_id": 37,
+   "order_date": "2026-11-11 18:35:00+02",
+   "order_day": "2026-11-11",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 259,
+   "customer_id": 58,
+   "order_date": "2026-11-04 09:30:00+02",
+   "order_day": "2026-11-04",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 260,
+   "customer_id": 18,
+   "order_date": "2026-11-19 19:45:00+02",
+   "order_day": "2026-11-19",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 261,
+   "customer_id": 52,
+   "order_date": "2026-11-20 15:20:00+02",
+   "order_day": "2026-11-20",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 262,
+   "customer_id": 40,
+   "order_date": "2026-11-26 10:55:00+02",
+   "order_day": "2026-11-26",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 263,
+   "customer_id": 35,
+   "order_date": "2026-11-26 10:30:00+02",
+   "order_day": "2026-11-26",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 264,
+   "customer_id": 12,
+   "order_date": "2026-11-07 19:20:00+02",
+   "order_day": "2026-11-07",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 265,
+   "customer_id": 46,
+   "order_date": "2026-11-04 15:40:00+02",
+   "order_day": "2026-11-04",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 266,
+   "customer_id": 42,
+   "order_date": "2026-11-27 21:55:00+02",
+   "order_day": "2026-11-27",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 267,
+   "customer_id": 54,
+   "order_date": "2026-11-16 14:10:00+02",
+   "order_day": "2026-11-16",
+   "status": "cancelled",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 268,
+   "customer_id": 12,
+   "order_date": "2026-11-19 16:20:00+02",
+   "order_day": "2026-11-19",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 269,
+   "customer_id": 6,
+   "order_date": "2026-11-02 17:30:00+02",
+   "order_day": "2026-11-02",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 270,
+   "customer_id": 21,
+   "order_date": "2026-11-09 14:15:00+02",
+   "order_day": "2026-11-09",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 271,
+   "customer_id": 51,
+   "order_date": "2026-11-13 17:20:00+02",
+   "order_day": "2026-11-13",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 272,
+   "customer_id": 19,
+   "order_date": "2026-11-12 17:30:00+02",
+   "order_day": "2026-11-12",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 273,
+   "customer_id": 57,
+   "order_date": "2026-11-16 13:30:00+02",
+   "order_day": "2026-11-16",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 274,
+   "customer_id": 24,
+   "order_date": "2026-11-12 10:15:00+02",
+   "order_day": "2026-11-12",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 275,
+   "customer_id": 20,
+   "order_date": "2026-11-09 19:40:00+02",
+   "order_day": "2026-11-09",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 276,
+   "customer_id": 1,
+   "order_date": "2026-11-17 17:00:00+02",
+   "order_day": "2026-11-17",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 277,
+   "customer_id": 29,
+   "order_date": "2026-11-26 15:15:00+02",
+   "order_day": "2026-11-26",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 278,
+   "customer_id": 38,
+   "order_date": "2026-11-15 12:00:00+02",
+   "order_day": "2026-11-15",
+   "status": "cancelled",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 279,
+   "customer_id": 20,
+   "order_date": "2026-11-06 18:10:00+02",
+   "order_day": "2026-11-06",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 280,
+   "customer_id": 60,
+   "order_date": "2026-11-25 18:55:00+02",
+   "order_day": "2026-11-25",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 281,
+   "customer_id": 8,
+   "order_date": "2026-11-07 16:35:00+02",
+   "order_day": "2026-11-07",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 282,
+   "customer_id": 15,
+   "order_date": "2026-11-12 21:20:00+02",
+   "order_day": "2026-11-12",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 283,
+   "customer_id": 36,
+   "order_date": "2026-11-16 13:30:00+02",
+   "order_day": "2026-11-16",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 284,
+   "customer_id": 6,
+   "order_date": "2026-11-19 17:55:00+02",
+   "order_day": "2026-11-19",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 285,
+   "customer_id": 26,
+   "order_date": "2026-11-26 16:40:00+02",
+   "order_day": "2026-11-26",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 286,
+   "customer_id": 51,
+   "order_date": "2026-11-23 14:25:00+02",
+   "order_day": "2026-11-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 287,
+   "customer_id": 54,
+   "order_date": "2026-11-04 13:40:00+02",
+   "order_day": "2026-11-04",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 288,
+   "customer_id": 16,
+   "order_date": "2026-11-11 10:35:00+02",
+   "order_day": "2026-11-11",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 289,
+   "customer_id": 38,
+   "order_date": "2026-11-12 18:00:00+02",
+   "order_day": "2026-11-12",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 290,
+   "customer_id": 36,
+   "order_date": "2026-11-13 19:00:00+02",
+   "order_day": "2026-11-13",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 291,
+   "customer_id": 42,
+   "order_date": "2026-11-22 17:05:00+02",
+   "order_day": "2026-11-22",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 292,
+   "customer_id": 51,
+   "order_date": "2026-11-12 13:45:00+02",
+   "order_day": "2026-11-12",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 293,
+   "customer_id": 29,
+   "order_date": "2026-11-20 18:20:00+02",
+   "order_day": "2026-11-20",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 294,
+   "customer_id": 35,
+   "order_date": "2026-11-26 09:45:00+02",
+   "order_day": "2026-11-26",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 295,
+   "customer_id": 17,
+   "order_date": "2026-11-11 12:40:00+02",
+   "order_day": "2026-11-11",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 296,
+   "customer_id": 24,
+   "order_date": "2026-11-27 16:15:00+02",
+   "order_day": "2026-11-27",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 297,
+   "customer_id": 8,
+   "order_date": "2026-11-15 14:20:00+02",
+   "order_day": "2026-11-15",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 298,
+   "customer_id": 30,
+   "order_date": "2026-11-18 13:10:00+02",
+   "order_day": "2026-11-18",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 299,
+   "customer_id": 17,
+   "order_date": "2026-11-09 10:45:00+02",
+   "order_day": "2026-11-09",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 300,
+   "customer_id": 33,
+   "order_date": "2026-11-27 19:30:00+02",
+   "order_day": "2026-11-27",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 301,
+   "customer_id": 18,
+   "order_date": "2026-11-30 15:20:00+02",
+   "order_day": "2026-11-30",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 302,
+   "customer_id": 41,
+   "order_date": "2026-11-28 22:05:00+02",
+   "order_day": "2026-11-28",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 303,
+   "customer_id": 33,
+   "order_date": "2026-11-20 15:00:00+02",
+   "order_day": "2026-11-20",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 304,
+   "customer_id": 26,
+   "order_date": "2026-11-22 13:50:00+02",
+   "order_day": "2026-11-22",
+   "status": "cancelled",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 305,
+   "customer_id": 25,
+   "order_date": "2026-11-07 10:25:00+02",
+   "order_day": "2026-11-07",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 306,
+   "customer_id": 11,
+   "order_date": "2026-11-13 22:00:00+02",
+   "order_day": "2026-11-13",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 307,
+   "customer_id": 36,
+   "order_date": "2026-11-03 18:10:00+02",
+   "order_day": "2026-11-03",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 308,
+   "customer_id": 56,
+   "order_date": "2026-11-27 22:40:00+02",
+   "order_day": "2026-11-27",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 309,
+   "customer_id": 8,
+   "order_date": "2026-11-25 13:15:00+02",
+   "order_day": "2026-11-25",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 310,
+   "customer_id": 27,
+   "order_date": "2026-11-27 09:10:00+02",
+   "order_day": "2026-11-27",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 311,
+   "customer_id": 17,
+   "order_date": "2026-11-19 12:10:00+02",
+   "order_day": "2026-11-19",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 312,
+   "customer_id": 60,
+   "order_date": "2026-11-03 09:00:00+02",
+   "order_day": "2026-11-03",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 313,
+   "customer_id": 12,
+   "order_date": "2026-11-15 10:45:00+02",
+   "order_day": "2026-11-15",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 314,
+   "customer_id": 3,
+   "order_date": "2026-11-28 15:45:00+02",
+   "order_day": "2026-11-28",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 315,
+   "customer_id": 42,
+   "order_date": "2026-11-10 21:50:00+02",
+   "order_day": "2026-11-10",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 316,
+   "customer_id": 59,
+   "order_date": "2026-11-03 09:40:00+02",
+   "order_day": "2026-11-03",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 317,
+   "customer_id": 4,
+   "order_date": "2026-11-30 09:20:00+02",
+   "order_day": "2026-11-30",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 318,
+   "customer_id": 51,
+   "order_date": "2026-11-07 13:30:00+02",
+   "order_day": "2026-11-07",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 319,
+   "customer_id": 25,
+   "order_date": "2026-11-12 12:35:00+02",
+   "order_day": "2026-11-12",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 320,
+   "customer_id": 53,
+   "order_date": "2026-11-25 22:00:00+02",
+   "order_day": "2026-11-25",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 321,
+   "customer_id": 52,
+   "order_date": "2026-11-18 14:40:00+02",
+   "order_day": "2026-11-18",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 322,
+   "customer_id": 40,
+   "order_date": "2026-11-04 18:35:00+02",
+   "order_day": "2026-11-04",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 323,
+   "customer_id": 32,
+   "order_date": "2026-11-26 15:45:00+02",
+   "order_day": "2026-11-26",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 324,
+   "customer_id": 57,
+   "order_date": "2026-11-24 20:40:00+02",
+   "order_day": "2026-11-24",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 325,
+   "customer_id": 14,
+   "order_date": "2026-11-27 22:15:00+02",
+   "order_day": "2026-11-27",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 326,
+   "customer_id": 3,
+   "order_date": "2026-11-20 17:40:00+02",
+   "order_day": "2026-11-20",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 327,
+   "customer_id": 15,
+   "order_date": "2026-11-29 20:40:00+02",
+   "order_day": "2026-11-29",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 328,
+   "customer_id": 2,
+   "order_date": "2026-11-06 13:25:00+02",
+   "order_day": "2026-11-06",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 329,
+   "customer_id": 42,
+   "order_date": "2026-11-01 17:55:00+02",
+   "order_day": "2026-11-01",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 330,
+   "customer_id": 41,
+   "order_date": "2026-11-24 10:45:00+02",
+   "order_day": "2026-11-24",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 331,
+   "customer_id": 21,
+   "order_date": "2026-11-07 16:50:00+02",
+   "order_day": "2026-11-07",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 332,
+   "customer_id": 26,
+   "order_date": "2026-11-02 15:15:00+02",
+   "order_day": "2026-11-02",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 333,
+   "customer_id": 14,
+   "order_date": "2026-11-09 18:30:00+02",
+   "order_day": "2026-11-09",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 334,
+   "customer_id": 51,
+   "order_date": "2026-11-20 22:05:00+02",
+   "order_day": "2026-11-20",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 335,
+   "customer_id": 48,
+   "order_date": "2026-11-14 15:35:00+02",
+   "order_day": "2026-11-14",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 336,
+   "customer_id": 7,
+   "order_date": "2026-11-23 09:30:00+02",
+   "order_day": "2026-11-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mohandessin Branch"
+  },
+  {
+   "id": 337,
+   "customer_id": 14,
+   "order_date": "2026-11-14 22:10:00+02",
+   "order_day": "2026-11-14",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Mansoura Branch"
+  },
+  {
+   "id": 338,
+   "customer_id": 47,
+   "order_date": "2026-11-06 18:20:00+02",
+   "order_day": "2026-11-06",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 339,
+   "customer_id": 33,
+   "order_date": "2026-11-04 10:30:00+02",
+   "order_day": "2026-11-04",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Nasr City Branch"
+  },
+  {
+   "id": 340,
+   "customer_id": 45,
+   "order_date": "2026-11-18 22:10:00+02",
+   "order_day": "2026-11-18",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  },
+  {
+   "id": 341,
+   "customer_id": 32,
+   "order_date": "2026-11-23 15:25:00+02",
+   "order_day": "2026-11-23",
+   "status": "completed",
+   "channel": "branch",
+   "branch": "Alexandria Branch"
+  },
+  {
+   "id": 342,
+   "customer_id": 29,
+   "order_date": "2026-11-13 14:55:00+02",
+   "order_day": "2026-11-13",
+   "status": "completed",
+   "channel": "online",
+   "branch": null
+  }
+ ],
+ "order_items": [
+  {
+   "id": 1,
+   "order_id": 1,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 2,
+   "order_id": 1,
+   "product_id": 11,
+   "quantity": 2,
+   "unit_price": 9100,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 3,
+   "order_id": 2,
+   "product_id": 14,
+   "quantity": 1,
+   "unit_price": 31610,
+   "discount_amount": 2610,
+   "return_amount": 0
+  },
+  {
+   "id": 4,
+   "order_id": 3,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 10960,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 5,
+   "order_id": 4,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 910,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 6,
+   "order_id": 5,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 900,
+   "discount_amount": 90,
+   "return_amount": 0
+  },
+  {
+   "id": 7,
+   "order_id": 6,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 910,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 8,
+   "order_id": 7,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 880,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 9,
+   "order_id": 8,
+   "product_id": 14,
+   "quantity": 2,
+   "unit_price": 31510,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 10,
+   "order_id": 9,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 23940,
+   "discount_amount": 1220,
+   "return_amount": 0
+  },
+  {
+   "id": 11,
+   "order_id": 9,
+   "product_id": 16,
+   "quantity": 1,
+   "unit_price": 12240,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 12,
+   "order_id": 9,
+   "product_id": 15,
+   "quantity": 1,
+   "unit_price": 7340,
+   "discount_amount": 0,
+   "return_amount": 7340
+  },
+  {
+   "id": 13,
+   "order_id": 9,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9800,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 14,
+   "order_id": 10,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 870,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 15,
+   "order_id": 10,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 33290,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 16,
+   "order_id": 11,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5380,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 17,
+   "order_id": 12,
+   "product_id": 16,
+   "quantity": 1,
+   "unit_price": 12340,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 18,
+   "order_id": 13,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 930,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 19,
+   "order_id": 14,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 2560,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 20,
+   "order_id": 14,
+   "product_id": 9,
+   "quantity": 1,
+   "unit_price": 27650,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 21,
+   "order_id": 14,
+   "product_id": 3,
+   "quantity": 1,
+   "unit_price": 45430,
+   "discount_amount": 4820,
+   "return_amount": 0
+  },
+  {
+   "id": 22,
+   "order_id": 15,
+   "product_id": 24,
+   "quantity": 2,
+   "unit_price": 3120,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 23,
+   "order_id": 15,
+   "product_id": 10,
+   "quantity": 1,
+   "unit_price": 17020,
+   "discount_amount": 1130,
+   "return_amount": 0
+  },
+  {
+   "id": 24,
+   "order_id": 16,
+   "product_id": 1,
+   "quantity": 3,
+   "unit_price": 18470,
+   "discount_amount": 0,
+   "return_amount": 27700
+  },
+  {
+   "id": 25,
+   "order_id": 16,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 460,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 26,
+   "order_id": 17,
+   "product_id": 19,
+   "quantity": 2,
+   "unit_price": 880,
+   "discount_amount": 250,
+   "return_amount": 0
+  },
+  {
+   "id": 27,
+   "order_id": 18,
+   "product_id": 3,
+   "quantity": 1,
+   "unit_price": 43830,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 28,
+   "order_id": 18,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 360,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 29,
+   "order_id": 19,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 880,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 30,
+   "order_id": 20,
+   "product_id": 16,
+   "quantity": 1,
+   "unit_price": 12770,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 31,
+   "order_id": 21,
+   "product_id": 10,
+   "quantity": 2,
+   "unit_price": 17410,
+   "discount_amount": 3580,
+   "return_amount": 0
+  },
+  {
+   "id": 32,
+   "order_id": 21,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 23790,
+   "discount_amount": 3130,
+   "return_amount": 0
+  },
+  {
+   "id": 33,
+   "order_id": 22,
+   "product_id": 15,
+   "quantity": 3,
+   "unit_price": 7540,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 34,
+   "order_id": 23,
+   "product_id": 9,
+   "quantity": 1,
+   "unit_price": 27520,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 35,
+   "order_id": 23,
+   "product_id": 14,
+   "quantity": 1,
+   "unit_price": 32320,
+   "discount_amount": 1880,
+   "return_amount": 0
+  },
+  {
+   "id": 36,
+   "order_id": 24,
+   "product_id": 14,
+   "quantity": 1,
+   "unit_price": 31870,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 37,
+   "order_id": 25,
+   "product_id": 14,
+   "quantity": 1,
+   "unit_price": 32380,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 38,
+   "order_id": 26,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9630,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 39,
+   "order_id": 27,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 450,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 40,
+   "order_id": 28,
+   "product_id": 5,
+   "quantity": 2,
+   "unit_price": 26240,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 41,
+   "order_id": 29,
+   "product_id": 10,
+   "quantity": 2,
+   "unit_price": 17470,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 42,
+   "order_id": 29,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 10840,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 43,
+   "order_id": 30,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 44,
+   "order_id": 30,
+   "product_id": 21,
+   "quantity": 2,
+   "unit_price": 440,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 45,
+   "order_id": 31,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 360,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 46,
+   "order_id": 32,
+   "product_id": 9,
+   "quantity": 1,
+   "unit_price": 28460,
+   "discount_amount": 0,
+   "return_amount": 28460
+  },
+  {
+   "id": 47,
+   "order_id": 32,
+   "product_id": 10,
+   "quantity": 1,
+   "unit_price": 17930,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 48,
+   "order_id": 33,
+   "product_id": 14,
+   "quantity": 2,
+   "unit_price": 33150,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 49,
+   "order_id": 33,
+   "product_id": 16,
+   "quantity": 2,
+   "unit_price": 12040,
+   "discount_amount": 2630,
+   "return_amount": 0
+  },
+  {
+   "id": 50,
+   "order_id": 34,
+   "product_id": 12,
+   "quantity": 1,
+   "unit_price": 37680,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 51,
+   "order_id": 34,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5330,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 52,
+   "order_id": 35,
+   "product_id": 16,
+   "quantity": 1,
+   "unit_price": 12540,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 53,
+   "order_id": 36,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5670,
+   "discount_amount": 790,
+   "return_amount": 0
+  },
+  {
+   "id": 54,
+   "order_id": 36,
+   "product_id": 15,
+   "quantity": 1,
+   "unit_price": 7460,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 55,
+   "order_id": 37,
+   "product_id": 21,
+   "quantity": 2,
+   "unit_price": 450,
+   "discount_amount": 110,
+   "return_amount": 0
+  },
+  {
+   "id": 56,
+   "order_id": 38,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 50,
+   "return_amount": 0
+  },
+  {
+   "id": 57,
+   "order_id": 38,
+   "product_id": 10,
+   "quantity": 1,
+   "unit_price": 16890,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 58,
+   "order_id": 39,
+   "product_id": 10,
+   "quantity": 1,
+   "unit_price": 18020,
+   "discount_amount": 2580,
+   "return_amount": 0
+  },
+  {
+   "id": 59,
+   "order_id": 39,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 19480,
+   "discount_amount": 1520,
+   "return_amount": 0
+  },
+  {
+   "id": 60,
+   "order_id": 39,
+   "product_id": 9,
+   "quantity": 1,
+   "unit_price": 27030,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 61,
+   "order_id": 40,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5580,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 62,
+   "order_id": 41,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 2560,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 63,
+   "order_id": 42,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 19420,
+   "discount_amount": 1170,
+   "return_amount": 0
+  },
+  {
+   "id": 64,
+   "order_id": 43,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1290,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 65,
+   "order_id": 43,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13620,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 66,
+   "order_id": 44,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 19160,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 67,
+   "order_id": 45,
+   "product_id": 12,
+   "quantity": 2,
+   "unit_price": 39140,
+   "discount_amount": 4870,
+   "return_amount": 0
+  },
+  {
+   "id": 68,
+   "order_id": 45,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 24270,
+   "discount_amount": 2340,
+   "return_amount": 0
+  },
+  {
+   "id": 69,
+   "order_id": 46,
+   "product_id": 1,
+   "quantity": 2,
+   "unit_price": 19610,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 70,
+   "order_id": 47,
+   "product_id": 2,
+   "quantity": 2,
+   "unit_price": 9230,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 71,
+   "order_id": 48,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 33700,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 72,
+   "order_id": 48,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 19340,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 73,
+   "order_id": 48,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 11170,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 74,
+   "order_id": 49,
+   "product_id": 3,
+   "quantity": 1,
+   "unit_price": 46040,
+   "discount_amount": 2860,
+   "return_amount": 0
+  },
+  {
+   "id": 75,
+   "order_id": 49,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9460,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 76,
+   "order_id": 50,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 18720,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 77,
+   "order_id": 51,
+   "product_id": 20,
+   "quantity": 2,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 78,
+   "order_id": 52,
+   "product_id": 16,
+   "quantity": 1,
+   "unit_price": 12550,
+   "discount_amount": 950,
+   "return_amount": 0
+  },
+  {
+   "id": 79,
+   "order_id": 52,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 910,
+   "discount_amount": 80,
+   "return_amount": 0
+  },
+  {
+   "id": 80,
+   "order_id": 52,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 24840,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 81,
+   "order_id": 53,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 8670,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 82,
+   "order_id": 53,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 83,
+   "order_id": 53,
+   "product_id": 1,
+   "quantity": 2,
+   "unit_price": 19050,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 84,
+   "order_id": 54,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 440,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 85,
+   "order_id": 54,
+   "product_id": 13,
+   "quantity": 2,
+   "unit_price": 28200,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 86,
+   "order_id": 55,
+   "product_id": 5,
+   "quantity": 1,
+   "unit_price": 25780,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 87,
+   "order_id": 56,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13460,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 88,
+   "order_id": 57,
+   "product_id": 23,
+   "quantity": 2,
+   "unit_price": 2480,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 89,
+   "order_id": 58,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9210,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 90,
+   "order_id": 58,
+   "product_id": 13,
+   "quantity": 1,
+   "unit_price": 28460,
+   "discount_amount": 2200,
+   "return_amount": 0
+  },
+  {
+   "id": 91,
+   "order_id": 59,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 92,
+   "order_id": 60,
+   "product_id": 9,
+   "quantity": 2,
+   "unit_price": 28740,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 93,
+   "order_id": 61,
+   "product_id": 22,
+   "quantity": 2,
+   "unit_price": 1290,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 94,
+   "order_id": 62,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13960,
+   "discount_amount": 1000,
+   "return_amount": 0
+  },
+  {
+   "id": 95,
+   "order_id": 63,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1300,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 96,
+   "order_id": 63,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 20,
+   "return_amount": 0
+  },
+  {
+   "id": 97,
+   "order_id": 63,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 8770,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 98,
+   "order_id": 63,
+   "product_id": 6,
+   "quantity": 3,
+   "unit_price": 33480,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 99,
+   "order_id": 64,
+   "product_id": 13,
+   "quantity": 2,
+   "unit_price": 27770,
+   "discount_amount": 6680,
+   "return_amount": 0
+  },
+  {
+   "id": 100,
+   "order_id": 65,
+   "product_id": 15,
+   "quantity": 3,
+   "unit_price": 7390,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 101,
+   "order_id": 65,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 340,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 102,
+   "order_id": 66,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 450,
+   "discount_amount": 60,
+   "return_amount": 0
+  },
+  {
+   "id": 103,
+   "order_id": 66,
+   "product_id": 24,
+   "quantity": 2,
+   "unit_price": 3090,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 104,
+   "order_id": 67,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1250,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 105,
+   "order_id": 68,
+   "product_id": 16,
+   "quantity": 1,
+   "unit_price": 12550,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 106,
+   "order_id": 68,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 930,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 107,
+   "order_id": 68,
+   "product_id": 9,
+   "quantity": 2,
+   "unit_price": 28840,
+   "discount_amount": 4790,
+   "return_amount": 0
+  },
+  {
+   "id": 108,
+   "order_id": 69,
+   "product_id": 2,
+   "quantity": 2,
+   "unit_price": 9790,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 109,
+   "order_id": 69,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5390,
+   "discount_amount": 0,
+   "return_amount": 2700
+  },
+  {
+   "id": 110,
+   "order_id": 70,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 350
+  },
+  {
+   "id": 111,
+   "order_id": 71,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 14030,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 112,
+   "order_id": 72,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 11310,
+   "discount_amount": 1630,
+   "return_amount": 0
+  },
+  {
+   "id": 113,
+   "order_id": 72,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 23480,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 114,
+   "order_id": 72,
+   "product_id": 21,
+   "quantity": 3,
+   "unit_price": 440,
+   "discount_amount": 180,
+   "return_amount": 0
+  },
+  {
+   "id": 115,
+   "order_id": 72,
+   "product_id": 5,
+   "quantity": 1,
+   "unit_price": 27550,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 116,
+   "order_id": 73,
+   "product_id": 9,
+   "quantity": 1,
+   "unit_price": 28470,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 117,
+   "order_id": 74,
+   "product_id": 5,
+   "quantity": 2,
+   "unit_price": 26550,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 118,
+   "order_id": 74,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 33710,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 119,
+   "order_id": 75,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 10930,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 120,
+   "order_id": 76,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 450,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 121,
+   "order_id": 77,
+   "product_id": 5,
+   "quantity": 2,
+   "unit_price": 27400,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 122,
+   "order_id": 78,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 19660,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 123,
+   "order_id": 78,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13490,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 124,
+   "order_id": 79,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 18250,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 125,
+   "order_id": 80,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1250,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 126,
+   "order_id": 80,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 340,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 127,
+   "order_id": 81,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 880,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 128,
+   "order_id": 81,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9640,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 129,
+   "order_id": 82,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 360,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 130,
+   "order_id": 82,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5620,
+   "discount_amount": 0,
+   "return_amount": 5620
+  },
+  {
+   "id": 131,
+   "order_id": 83,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5620,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 132,
+   "order_id": 83,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 23300,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 133,
+   "order_id": 83,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 8850,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 134,
+   "order_id": 83,
+   "product_id": 12,
+   "quantity": 1,
+   "unit_price": 40270,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 135,
+   "order_id": 84,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 18700,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 136,
+   "order_id": 85,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 2460,
+   "discount_amount": 160,
+   "return_amount": 0
+  },
+  {
+   "id": 137,
+   "order_id": 86,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9820,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 138,
+   "order_id": 87,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 24540,
+   "discount_amount": 1960,
+   "return_amount": 0
+  },
+  {
+   "id": 139,
+   "order_id": 88,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 360,
+   "discount_amount": 40,
+   "return_amount": 0
+  },
+  {
+   "id": 140,
+   "order_id": 89,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 11180,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 141,
+   "order_id": 89,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 920,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 142,
+   "order_id": 90,
+   "product_id": 10,
+   "quantity": 3,
+   "unit_price": 17190,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 143,
+   "order_id": 91,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1340,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 144,
+   "order_id": 92,
+   "product_id": 19,
+   "quantity": 3,
+   "unit_price": 900,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 145,
+   "order_id": 93,
+   "product_id": 21,
+   "quantity": 3,
+   "unit_price": 430,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 146,
+   "order_id": 94,
+   "product_id": 7,
+   "quantity": 1,
+   "unit_price": 54210,
+   "discount_amount": 0,
+   "return_amount": 27100
+  },
+  {
+   "id": 147,
+   "order_id": 94,
+   "product_id": 5,
+   "quantity": 1,
+   "unit_price": 27470,
+   "discount_amount": 2450,
+   "return_amount": 25020
+  },
+  {
+   "id": 148,
+   "order_id": 95,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1320,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 149,
+   "order_id": 96,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 920,
+   "discount_amount": 0,
+   "return_amount": 460
+  },
+  {
+   "id": 150,
+   "order_id": 97,
+   "product_id": 21,
+   "quantity": 2,
+   "unit_price": 460,
+   "discount_amount": 80,
+   "return_amount": 0
+  },
+  {
+   "id": 151,
+   "order_id": 97,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 360,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 152,
+   "order_id": 97,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 32550,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 153,
+   "order_id": 98,
+   "product_id": 13,
+   "quantity": 1,
+   "unit_price": 27530,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 154,
+   "order_id": 99,
+   "product_id": 13,
+   "quantity": 1,
+   "unit_price": 27620,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 155,
+   "order_id": 100,
+   "product_id": 14,
+   "quantity": 1,
+   "unit_price": 32450,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 156,
+   "order_id": 100,
+   "product_id": 3,
+   "quantity": 1,
+   "unit_price": 44380,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 157,
+   "order_id": 101,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 870,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 158,
+   "order_id": 102,
+   "product_id": 22,
+   "quantity": 3,
+   "unit_price": 1250,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 159,
+   "order_id": 103,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 8720,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 160,
+   "order_id": 104,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 9320,
+   "discount_amount": 920,
+   "return_amount": 0
+  },
+  {
+   "id": 161,
+   "order_id": 105,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 880,
+   "discount_amount": 120,
+   "return_amount": 0
+  },
+  {
+   "id": 162,
+   "order_id": 106,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1270,
+   "discount_amount": 180,
+   "return_amount": 0
+  },
+  {
+   "id": 163,
+   "order_id": 107,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 12980,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 164,
+   "order_id": 107,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 165,
+   "order_id": 107,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 34240,
+   "discount_amount": 2550,
+   "return_amount": 0
+  },
+  {
+   "id": 166,
+   "order_id": 108,
+   "product_id": 16,
+   "quantity": 3,
+   "unit_price": 12550,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 167,
+   "order_id": 109,
+   "product_id": 5,
+   "quantity": 2,
+   "unit_price": 25980,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 168,
+   "order_id": 110,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9820,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 169,
+   "order_id": 111,
+   "product_id": 22,
+   "quantity": 2,
+   "unit_price": 1320,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 170,
+   "order_id": 112,
+   "product_id": 10,
+   "quantity": 1,
+   "unit_price": 17670,
+   "discount_amount": 1150,
+   "return_amount": 0
+  },
+  {
+   "id": 171,
+   "order_id": 113,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 2420,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 172,
+   "order_id": 114,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 450,
+   "discount_amount": 60,
+   "return_amount": 0
+  },
+  {
+   "id": 173,
+   "order_id": 114,
+   "product_id": 1,
+   "quantity": 2,
+   "unit_price": 19420,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 174,
+   "order_id": 114,
+   "product_id": 15,
+   "quantity": 1,
+   "unit_price": 7490,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 175,
+   "order_id": 115,
+   "product_id": 2,
+   "quantity": 2,
+   "unit_price": 9270,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 176,
+   "order_id": 116,
+   "product_id": 10,
+   "quantity": 1,
+   "unit_price": 17280,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 177,
+   "order_id": 116,
+   "product_id": 13,
+   "quantity": 1,
+   "unit_price": 26870,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 178,
+   "order_id": 117,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1320,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 179,
+   "order_id": 117,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9580,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 180,
+   "order_id": 118,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9190,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 181,
+   "order_id": 119,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 440,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 182,
+   "order_id": 119,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 2590,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 183,
+   "order_id": 119,
+   "product_id": 16,
+   "quantity": 1,
+   "unit_price": 12530,
+   "discount_amount": 1080,
+   "return_amount": 0
+  },
+  {
+   "id": 184,
+   "order_id": 120,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 33190,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 185,
+   "order_id": 120,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 360,
+   "discount_amount": 30,
+   "return_amount": 0
+  },
+  {
+   "id": 186,
+   "order_id": 121,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 187,
+   "order_id": 122,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1310,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 188,
+   "order_id": 122,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 23700,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 189,
+   "order_id": 123,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9210,
+   "discount_amount": 520,
+   "return_amount": 0
+  },
+  {
+   "id": 190,
+   "order_id": 123,
+   "product_id": 21,
+   "quantity": 2,
+   "unit_price": 470,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 191,
+   "order_id": 124,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9510,
+   "discount_amount": 0,
+   "return_amount": 9510
+  },
+  {
+   "id": 192,
+   "order_id": 125,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 34160,
+   "discount_amount": 0,
+   "return_amount": 34160
+  },
+  {
+   "id": 193,
+   "order_id": 125,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9850,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 194,
+   "order_id": 126,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 870,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 195,
+   "order_id": 127,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 9210,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 196,
+   "order_id": 128,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9650,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 197,
+   "order_id": 129,
+   "product_id": 5,
+   "quantity": 1,
+   "unit_price": 27210,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 198,
+   "order_id": 130,
+   "product_id": 13,
+   "quantity": 1,
+   "unit_price": 26530,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 199,
+   "order_id": 131,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5450,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 200,
+   "order_id": 132,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 10880,
+   "discount_amount": 640,
+   "return_amount": 0
+  },
+  {
+   "id": 201,
+   "order_id": 132,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9500,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 202,
+   "order_id": 133,
+   "product_id": 5,
+   "quantity": 2,
+   "unit_price": 26060,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 203,
+   "order_id": 133,
+   "product_id": 10,
+   "quantity": 2,
+   "unit_price": 17930,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 204,
+   "order_id": 134,
+   "product_id": 2,
+   "quantity": 2,
+   "unit_price": 9820,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 205,
+   "order_id": 135,
+   "product_id": 9,
+   "quantity": 1,
+   "unit_price": 28390,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 206,
+   "order_id": 136,
+   "product_id": 24,
+   "quantity": 1,
+   "unit_price": 3290,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 207,
+   "order_id": 137,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 10940,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 208,
+   "order_id": 138,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 11180,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 209,
+   "order_id": 138,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 19150,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 210,
+   "order_id": 138,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 2570,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 211,
+   "order_id": 139,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 11350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 212,
+   "order_id": 140,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 24910,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 213,
+   "order_id": 141,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1260,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 214,
+   "order_id": 142,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13830,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 215,
+   "order_id": 143,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 440,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 216,
+   "order_id": 144,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 440,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 217,
+   "order_id": 144,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 2570,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 218,
+   "order_id": 145,
+   "product_id": 4,
+   "quantity": 2,
+   "unit_price": 13150,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 219,
+   "order_id": 145,
+   "product_id": 14,
+   "quantity": 2,
+   "unit_price": 31890,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 220,
+   "order_id": 146,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5420,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 221,
+   "order_id": 146,
+   "product_id": 1,
+   "quantity": 2,
+   "unit_price": 18410,
+   "discount_amount": 2370,
+   "return_amount": 0
+  },
+  {
+   "id": 222,
+   "order_id": 147,
+   "product_id": 3,
+   "quantity": 1,
+   "unit_price": 43510,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 223,
+   "order_id": 148,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13700,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 224,
+   "order_id": 149,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 9120,
+   "discount_amount": 1030,
+   "return_amount": 0
+  },
+  {
+   "id": 225,
+   "order_id": 150,
+   "product_id": 1,
+   "quantity": 2,
+   "unit_price": 18720,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 226,
+   "order_id": 151,
+   "product_id": 16,
+   "quantity": 1,
+   "unit_price": 12870,
+   "discount_amount": 980,
+   "return_amount": 0
+  },
+  {
+   "id": 227,
+   "order_id": 152,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 890,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 228,
+   "order_id": 153,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1330,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 229,
+   "order_id": 153,
+   "product_id": 13,
+   "quantity": 1,
+   "unit_price": 27210,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 230,
+   "order_id": 154,
+   "product_id": 22,
+   "quantity": 2,
+   "unit_price": 1340,
+   "discount_amount": 220,
+   "return_amount": 0
+  },
+  {
+   "id": 231,
+   "order_id": 155,
+   "product_id": 5,
+   "quantity": 1,
+   "unit_price": 27110,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 232,
+   "order_id": 156,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 23430,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 233,
+   "order_id": 156,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 440,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 234,
+   "order_id": 156,
+   "product_id": 19,
+   "quantity": 2,
+   "unit_price": 900,
+   "discount_amount": 160,
+   "return_amount": 0
+  },
+  {
+   "id": 235,
+   "order_id": 157,
+   "product_id": 24,
+   "quantity": 1,
+   "unit_price": 3120,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 236,
+   "order_id": 158,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 237,
+   "order_id": 159,
+   "product_id": 5,
+   "quantity": 1,
+   "unit_price": 25660,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 238,
+   "order_id": 160,
+   "product_id": 5,
+   "quantity": 3,
+   "unit_price": 26990,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 239,
+   "order_id": 160,
+   "product_id": 9,
+   "quantity": 1,
+   "unit_price": 28370,
+   "discount_amount": 3270,
+   "return_amount": 0
+  },
+  {
+   "id": 240,
+   "order_id": 161,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13940,
+   "discount_amount": 1960,
+   "return_amount": 0
+  },
+  {
+   "id": 241,
+   "order_id": 161,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 8780,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 242,
+   "order_id": 161,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5680,
+   "discount_amount": 530,
+   "return_amount": 0
+  },
+  {
+   "id": 243,
+   "order_id": 162,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13270,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 244,
+   "order_id": 162,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 19560,
+   "discount_amount": 2060,
+   "return_amount": 0
+  },
+  {
+   "id": 245,
+   "order_id": 163,
+   "product_id": 12,
+   "quantity": 1,
+   "unit_price": 38130,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 246,
+   "order_id": 164,
+   "product_id": 3,
+   "quantity": 1,
+   "unit_price": 46690,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 247,
+   "order_id": 164,
+   "product_id": 21,
+   "quantity": 3,
+   "unit_price": 450,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 248,
+   "order_id": 165,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 249,
+   "order_id": 165,
+   "product_id": 16,
+   "quantity": 1,
+   "unit_price": 12700,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 250,
+   "order_id": 166,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9370,
+   "discount_amount": 740,
+   "return_amount": 0
+  },
+  {
+   "id": 251,
+   "order_id": 166,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 180
+  },
+  {
+   "id": 252,
+   "order_id": 167,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 890,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 253,
+   "order_id": 168,
+   "product_id": 20,
+   "quantity": 2,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 254,
+   "order_id": 168,
+   "product_id": 12,
+   "quantity": 1,
+   "unit_price": 39040,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 255,
+   "order_id": 169,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9330,
+   "discount_amount": 890,
+   "return_amount": 0
+  },
+  {
+   "id": 256,
+   "order_id": 169,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 23580,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 257,
+   "order_id": 169,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 360,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 258,
+   "order_id": 170,
+   "product_id": 12,
+   "quantity": 1,
+   "unit_price": 40250,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 259,
+   "order_id": 170,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 24650,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 260,
+   "order_id": 171,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 261,
+   "order_id": 172,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5690,
+   "discount_amount": 660,
+   "return_amount": 0
+  },
+  {
+   "id": 262,
+   "order_id": 172,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 9090,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 263,
+   "order_id": 173,
+   "product_id": 14,
+   "quantity": 1,
+   "unit_price": 32550,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 264,
+   "order_id": 174,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 880,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 265,
+   "order_id": 174,
+   "product_id": 10,
+   "quantity": 1,
+   "unit_price": 18030,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 266,
+   "order_id": 175,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9690,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 267,
+   "order_id": 176,
+   "product_id": 5,
+   "quantity": 1,
+   "unit_price": 27430,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 268,
+   "order_id": 177,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9280,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 269,
+   "order_id": 178,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 2450,
+   "discount_amount": 210,
+   "return_amount": 0
+  },
+  {
+   "id": 270,
+   "order_id": 179,
+   "product_id": 16,
+   "quantity": 1,
+   "unit_price": 12250,
+   "discount_amount": 1130,
+   "return_amount": 0
+  },
+  {
+   "id": 271,
+   "order_id": 179,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 272,
+   "order_id": 179,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1260,
+   "discount_amount": 80,
+   "return_amount": 0
+  },
+  {
+   "id": 273,
+   "order_id": 180,
+   "product_id": 10,
+   "quantity": 3,
+   "unit_price": 17910,
+   "discount_amount": 7250,
+   "return_amount": 0
+  },
+  {
+   "id": 274,
+   "order_id": 181,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1270,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 275,
+   "order_id": 182,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 19230,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 276,
+   "order_id": 182,
+   "product_id": 2,
+   "quantity": 2,
+   "unit_price": 9600,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 277,
+   "order_id": 182,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 360,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 278,
+   "order_id": 183,
+   "product_id": 23,
+   "quantity": 3,
+   "unit_price": 2470,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 279,
+   "order_id": 184,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 870,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 280,
+   "order_id": 185,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1250,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 281,
+   "order_id": 185,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 23480,
+   "discount_amount": 0,
+   "return_amount": 11740
+  },
+  {
+   "id": 282,
+   "order_id": 186,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 33260,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 283,
+   "order_id": 186,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 2460,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 284,
+   "order_id": 186,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 10660,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 285,
+   "order_id": 186,
+   "product_id": 13,
+   "quantity": 1,
+   "unit_price": 27930,
+   "discount_amount": 2520,
+   "return_amount": 12700
+  },
+  {
+   "id": 286,
+   "order_id": 187,
+   "product_id": 15,
+   "quantity": 2,
+   "unit_price": 7730,
+   "discount_amount": 1180,
+   "return_amount": 0
+  },
+  {
+   "id": 287,
+   "order_id": 187,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 8920,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 288,
+   "order_id": 188,
+   "product_id": 16,
+   "quantity": 1,
+   "unit_price": 12880,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 289,
+   "order_id": 189,
+   "product_id": 5,
+   "quantity": 1,
+   "unit_price": 27160,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 290,
+   "order_id": 190,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5340,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 291,
+   "order_id": 190,
+   "product_id": 15,
+   "quantity": 3,
+   "unit_price": 7650,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 292,
+   "order_id": 191,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 18730,
+   "discount_amount": 1450,
+   "return_amount": 0
+  },
+  {
+   "id": 293,
+   "order_id": 192,
+   "product_id": 20,
+   "quantity": 3,
+   "unit_price": 340,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 294,
+   "order_id": 192,
+   "product_id": 1,
+   "quantity": 2,
+   "unit_price": 18760,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 295,
+   "order_id": 193,
+   "product_id": 24,
+   "quantity": 1,
+   "unit_price": 3230,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 296,
+   "order_id": 194,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 18830,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 297,
+   "order_id": 195,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1320,
+   "discount_amount": 110,
+   "return_amount": 0
+  },
+  {
+   "id": 298,
+   "order_id": 196,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5670,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 299,
+   "order_id": 196,
+   "product_id": 5,
+   "quantity": 1,
+   "unit_price": 26280,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 300,
+   "order_id": 197,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 24400,
+   "discount_amount": 2410,
+   "return_amount": 0
+  },
+  {
+   "id": 301,
+   "order_id": 197,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 18410,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 302,
+   "order_id": 197,
+   "product_id": 21,
+   "quantity": 2,
+   "unit_price": 440,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 303,
+   "order_id": 198,
+   "product_id": 12,
+   "quantity": 1,
+   "unit_price": 37920,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 304,
+   "order_id": 199,
+   "product_id": 3,
+   "quantity": 1,
+   "unit_price": 45980,
+   "discount_amount": 4530,
+   "return_amount": 0
+  },
+  {
+   "id": 305,
+   "order_id": 199,
+   "product_id": 14,
+   "quantity": 3,
+   "unit_price": 31430,
+   "discount_amount": 10830,
+   "return_amount": 0
+  },
+  {
+   "id": 306,
+   "order_id": 199,
+   "product_id": 5,
+   "quantity": 3,
+   "unit_price": 26340,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 307,
+   "order_id": 200,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 32670,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 308,
+   "order_id": 201,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 23760,
+   "discount_amount": 1470,
+   "return_amount": 0
+  },
+  {
+   "id": 309,
+   "order_id": 202,
+   "product_id": 3,
+   "quantity": 1,
+   "unit_price": 46690,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 310,
+   "order_id": 202,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 340,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 311,
+   "order_id": 202,
+   "product_id": 24,
+   "quantity": 1,
+   "unit_price": 3110,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 312,
+   "order_id": 203,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1290,
+   "discount_amount": 130,
+   "return_amount": 0
+  },
+  {
+   "id": 313,
+   "order_id": 204,
+   "product_id": 7,
+   "quantity": 1,
+   "unit_price": 56480,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 314,
+   "order_id": 204,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13550,
+   "discount_amount": 1740,
+   "return_amount": 0
+  },
+  {
+   "id": 315,
+   "order_id": 204,
+   "product_id": 15,
+   "quantity": 3,
+   "unit_price": 7320,
+   "discount_amount": 2160,
+   "return_amount": 0
+  },
+  {
+   "id": 316,
+   "order_id": 205,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 8820,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 317,
+   "order_id": 206,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 930,
+   "discount_amount": 100,
+   "return_amount": 0
+  },
+  {
+   "id": 318,
+   "order_id": 206,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1280,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 319,
+   "order_id": 206,
+   "product_id": 15,
+   "quantity": 1,
+   "unit_price": 7580,
+   "discount_amount": 470,
+   "return_amount": 0
+  },
+  {
+   "id": 320,
+   "order_id": 207,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1340,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 321,
+   "order_id": 207,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 23370,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 322,
+   "order_id": 207,
+   "product_id": 5,
+   "quantity": 1,
+   "unit_price": 25870,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 323,
+   "order_id": 208,
+   "product_id": 15,
+   "quantity": 1,
+   "unit_price": 7400,
+   "discount_amount": 800,
+   "return_amount": 0
+  },
+  {
+   "id": 324,
+   "order_id": 209,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 360,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 325,
+   "order_id": 210,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9520,
+   "discount_amount": 0,
+   "return_amount": 4760
+  },
+  {
+   "id": 326,
+   "order_id": 211,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 880,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 327,
+   "order_id": 212,
+   "product_id": 3,
+   "quantity": 1,
+   "unit_price": 43620,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 328,
+   "order_id": 212,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5430,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 329,
+   "order_id": 213,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 24470,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 330,
+   "order_id": 213,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 11140,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 331,
+   "order_id": 214,
+   "product_id": 17,
+   "quantity": 2,
+   "unit_price": 10940,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 332,
+   "order_id": 215,
+   "product_id": 15,
+   "quantity": 1,
+   "unit_price": 7750,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 333,
+   "order_id": 215,
+   "product_id": 21,
+   "quantity": 2,
+   "unit_price": 430,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 334,
+   "order_id": 216,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1300,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 335,
+   "order_id": 216,
+   "product_id": 13,
+   "quantity": 1,
+   "unit_price": 28080,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 336,
+   "order_id": 217,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 920,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 337,
+   "order_id": 217,
+   "product_id": 14,
+   "quantity": 1,
+   "unit_price": 32320,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 338,
+   "order_id": 218,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 339,
+   "order_id": 219,
+   "product_id": 13,
+   "quantity": 2,
+   "unit_price": 26550,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 340,
+   "order_id": 219,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 10910,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 341,
+   "order_id": 220,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 360,
+   "discount_amount": 20,
+   "return_amount": 170
+  },
+  {
+   "id": 342,
+   "order_id": 221,
+   "product_id": 3,
+   "quantity": 2,
+   "unit_price": 46240,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 343,
+   "order_id": 222,
+   "product_id": 13,
+   "quantity": 1,
+   "unit_price": 26920,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 344,
+   "order_id": 223,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 23210,
+   "discount_amount": 3120,
+   "return_amount": 0
+  },
+  {
+   "id": 345,
+   "order_id": 223,
+   "product_id": 24,
+   "quantity": 1,
+   "unit_price": 3220,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 346,
+   "order_id": 223,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 10640,
+   "discount_amount": 1450,
+   "return_amount": 0
+  },
+  {
+   "id": 347,
+   "order_id": 224,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1300,
+   "discount_amount": 150,
+   "return_amount": 0
+  },
+  {
+   "id": 348,
+   "order_id": 225,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1290,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 349,
+   "order_id": 226,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 930,
+   "discount_amount": 0,
+   "return_amount": 460
+  },
+  {
+   "id": 350,
+   "order_id": 226,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5420,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 351,
+   "order_id": 227,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 32020,
+   "discount_amount": 4780,
+   "return_amount": 0
+  },
+  {
+   "id": 352,
+   "order_id": 227,
+   "product_id": 20,
+   "quantity": 3,
+   "unit_price": 340,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 353,
+   "order_id": 227,
+   "product_id": 5,
+   "quantity": 2,
+   "unit_price": 25980,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 354,
+   "order_id": 227,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 890,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 355,
+   "order_id": 228,
+   "product_id": 3,
+   "quantity": 1,
+   "unit_price": 46570,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 356,
+   "order_id": 228,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 8670,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 357,
+   "order_id": 229,
+   "product_id": 24,
+   "quantity": 2,
+   "unit_price": 3090,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 358,
+   "order_id": 229,
+   "product_id": 10,
+   "quantity": 1,
+   "unit_price": 17850,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 359,
+   "order_id": 229,
+   "product_id": 5,
+   "quantity": 1,
+   "unit_price": 27170,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 360,
+   "order_id": 230,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 870,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 361,
+   "order_id": 230,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 19410,
+   "discount_amount": 1440,
+   "return_amount": 0
+  },
+  {
+   "id": 362,
+   "order_id": 231,
+   "product_id": 7,
+   "quantity": 1,
+   "unit_price": 56370,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 363,
+   "order_id": 232,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 8880,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 364,
+   "order_id": 232,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 2470,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 365,
+   "order_id": 233,
+   "product_id": 22,
+   "quantity": 3,
+   "unit_price": 1280,
+   "discount_amount": 430,
+   "return_amount": 0
+  },
+  {
+   "id": 366,
+   "order_id": 234,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5500,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 367,
+   "order_id": 235,
+   "product_id": 15,
+   "quantity": 1,
+   "unit_price": 7560,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 368,
+   "order_id": 235,
+   "product_id": 8,
+   "quantity": 3,
+   "unit_price": 24180,
+   "discount_amount": 3940,
+   "return_amount": 0
+  },
+  {
+   "id": 369,
+   "order_id": 235,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9330,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 370,
+   "order_id": 236,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 880,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 371,
+   "order_id": 237,
+   "product_id": 1,
+   "quantity": 2,
+   "unit_price": 18890,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 372,
+   "order_id": 238,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13010,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 373,
+   "order_id": 238,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 460,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 374,
+   "order_id": 239,
+   "product_id": 3,
+   "quantity": 1,
+   "unit_price": 43450,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 375,
+   "order_id": 240,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1250,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 376,
+   "order_id": 240,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9290,
+   "discount_amount": 1280,
+   "return_amount": 4000
+  },
+  {
+   "id": 377,
+   "order_id": 241,
+   "product_id": 1,
+   "quantity": 2,
+   "unit_price": 18640,
+   "discount_amount": 3190,
+   "return_amount": 0
+  },
+  {
+   "id": 378,
+   "order_id": 242,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 20,
+   "return_amount": 0
+  },
+  {
+   "id": 379,
+   "order_id": 243,
+   "product_id": 7,
+   "quantity": 1,
+   "unit_price": 56290,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 380,
+   "order_id": 244,
+   "product_id": 5,
+   "quantity": 2,
+   "unit_price": 26300,
+   "discount_amount": 5070,
+   "return_amount": 0
+  },
+  {
+   "id": 381,
+   "order_id": 244,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5350,
+   "discount_amount": 790,
+   "return_amount": 0
+  },
+  {
+   "id": 382,
+   "order_id": 244,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 50,
+   "return_amount": 0
+  },
+  {
+   "id": 383,
+   "order_id": 245,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1320,
+   "discount_amount": 180,
+   "return_amount": 0
+  },
+  {
+   "id": 384,
+   "order_id": 245,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 460,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 385,
+   "order_id": 245,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9660,
+   "discount_amount": 740,
+   "return_amount": 0
+  },
+  {
+   "id": 386,
+   "order_id": 246,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 18830,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 387,
+   "order_id": 247,
+   "product_id": 3,
+   "quantity": 2,
+   "unit_price": 45500,
+   "discount_amount": 11420,
+   "return_amount": 0
+  },
+  {
+   "id": 388,
+   "order_id": 247,
+   "product_id": 24,
+   "quantity": 1,
+   "unit_price": 3220,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 389,
+   "order_id": 248,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5590,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 390,
+   "order_id": 248,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1260,
+   "discount_amount": 100,
+   "return_amount": 0
+  },
+  {
+   "id": 391,
+   "order_id": 249,
+   "product_id": 20,
+   "quantity": 2,
+   "unit_price": 350,
+   "discount_amount": 90,
+   "return_amount": 0
+  },
+  {
+   "id": 392,
+   "order_id": 249,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 440,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 393,
+   "order_id": 250,
+   "product_id": 24,
+   "quantity": 1,
+   "unit_price": 3190,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 394,
+   "order_id": 251,
+   "product_id": 10,
+   "quantity": 1,
+   "unit_price": 16860,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 395,
+   "order_id": 252,
+   "product_id": 18,
+   "quantity": 1,
+   "unit_price": 5670,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 396,
+   "order_id": 253,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 900,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 397,
+   "order_id": 253,
+   "product_id": 10,
+   "quantity": 2,
+   "unit_price": 17010,
+   "discount_amount": 2740,
+   "return_amount": 0
+  },
+  {
+   "id": 398,
+   "order_id": 254,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9770,
+   "discount_amount": 990,
+   "return_amount": 0
+  },
+  {
+   "id": 399,
+   "order_id": 255,
+   "product_id": 10,
+   "quantity": 1,
+   "unit_price": 17820,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 400,
+   "order_id": 255,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 340,
+   "discount_amount": 0,
+   "return_amount": 340
+  },
+  {
+   "id": 401,
+   "order_id": 255,
+   "product_id": 7,
+   "quantity": 1,
+   "unit_price": 55790,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 402,
+   "order_id": 256,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9240,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 403,
+   "order_id": 257,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13410,
+   "discount_amount": 1690,
+   "return_amount": 0
+  },
+  {
+   "id": 404,
+   "order_id": 257,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 10790,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 405,
+   "order_id": 258,
+   "product_id": 9,
+   "quantity": 1,
+   "unit_price": 26900,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 406,
+   "order_id": 258,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 880,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 407,
+   "order_id": 258,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9560,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 408,
+   "order_id": 259,
+   "product_id": 16,
+   "quantity": 1,
+   "unit_price": 12880,
+   "discount_amount": 1110,
+   "return_amount": 0
+  },
+  {
+   "id": 409,
+   "order_id": 260,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 33300,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 410,
+   "order_id": 260,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 11080,
+   "discount_amount": 0,
+   "return_amount": 11080
+  },
+  {
+   "id": 411,
+   "order_id": 261,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9690,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 412,
+   "order_id": 261,
+   "product_id": 8,
+   "quantity": 2,
+   "unit_price": 23140,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 413,
+   "order_id": 262,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 11410,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 414,
+   "order_id": 262,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13830,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 415,
+   "order_id": 262,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 440,
+   "discount_amount": 30,
+   "return_amount": 0
+  },
+  {
+   "id": 416,
+   "order_id": 263,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1330,
+   "discount_amount": 130,
+   "return_amount": 0
+  },
+  {
+   "id": 417,
+   "order_id": 263,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 31940,
+   "discount_amount": 0,
+   "return_amount": 31940
+  },
+  {
+   "id": 418,
+   "order_id": 264,
+   "product_id": 10,
+   "quantity": 1,
+   "unit_price": 18160,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 419,
+   "order_id": 265,
+   "product_id": 10,
+   "quantity": 1,
+   "unit_price": 17260,
+   "discount_amount": 1930,
+   "return_amount": 0
+  },
+  {
+   "id": 420,
+   "order_id": 265,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 23840,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 421,
+   "order_id": 266,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1310,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 422,
+   "order_id": 267,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 910,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 423,
+   "order_id": 268,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1310,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 424,
+   "order_id": 269,
+   "product_id": 12,
+   "quantity": 1,
+   "unit_price": 38840,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 425,
+   "order_id": 270,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 930,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 426,
+   "order_id": 271,
+   "product_id": 15,
+   "quantity": 1,
+   "unit_price": 7540,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 427,
+   "order_id": 272,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 450,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 428,
+   "order_id": 273,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9770,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 429,
+   "order_id": 274,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 920,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 430,
+   "order_id": 275,
+   "product_id": 10,
+   "quantity": 1,
+   "unit_price": 17330,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 431,
+   "order_id": 275,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 470,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 432,
+   "order_id": 275,
+   "product_id": 19,
+   "quantity": 2,
+   "unit_price": 870,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 433,
+   "order_id": 275,
+   "product_id": 3,
+   "quantity": 1,
+   "unit_price": 43480,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 434,
+   "order_id": 276,
+   "product_id": 3,
+   "quantity": 1,
+   "unit_price": 44770,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 435,
+   "order_id": 277,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 8870,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 436,
+   "order_id": 277,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 11170,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 437,
+   "order_id": 278,
+   "product_id": 5,
+   "quantity": 1,
+   "unit_price": 25590,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 438,
+   "order_id": 278,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 33370,
+   "discount_amount": 3460,
+   "return_amount": 0
+  },
+  {
+   "id": 439,
+   "order_id": 279,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 900,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 440,
+   "order_id": 280,
+   "product_id": 21,
+   "quantity": 3,
+   "unit_price": 450,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 441,
+   "order_id": 280,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 2450,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 442,
+   "order_id": 281,
+   "product_id": 6,
+   "quantity": 2,
+   "unit_price": 34300,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 443,
+   "order_id": 282,
+   "product_id": 10,
+   "quantity": 2,
+   "unit_price": 17130,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 444,
+   "order_id": 282,
+   "product_id": 16,
+   "quantity": 1,
+   "unit_price": 12610,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 445,
+   "order_id": 283,
+   "product_id": 12,
+   "quantity": 1,
+   "unit_price": 40180,
+   "discount_amount": 3120,
+   "return_amount": 0
+  },
+  {
+   "id": 446,
+   "order_id": 284,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 360,
+   "discount_amount": 20,
+   "return_amount": 0
+  },
+  {
+   "id": 447,
+   "order_id": 285,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 440,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 448,
+   "order_id": 286,
+   "product_id": 5,
+   "quantity": 3,
+   "unit_price": 27010,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 449,
+   "order_id": 287,
+   "product_id": 7,
+   "quantity": 1,
+   "unit_price": 53120,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 450,
+   "order_id": 288,
+   "product_id": 3,
+   "quantity": 1,
+   "unit_price": 43600,
+   "discount_amount": 4620,
+   "return_amount": 0
+  },
+  {
+   "id": 451,
+   "order_id": 288,
+   "product_id": 10,
+   "quantity": 1,
+   "unit_price": 17700,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 452,
+   "order_id": 288,
+   "product_id": 13,
+   "quantity": 1,
+   "unit_price": 26770,
+   "discount_amount": 2050,
+   "return_amount": 0
+  },
+  {
+   "id": 453,
+   "order_id": 289,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 920,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 454,
+   "order_id": 289,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 18850,
+   "discount_amount": 0,
+   "return_amount": 18850
+  },
+  {
+   "id": 455,
+   "order_id": 290,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13610,
+   "discount_amount": 0,
+   "return_amount": 6800
+  },
+  {
+   "id": 456,
+   "order_id": 291,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 450,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 457,
+   "order_id": 292,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 880,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 458,
+   "order_id": 293,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1280,
+   "discount_amount": 0,
+   "return_amount": 1280
+  },
+  {
+   "id": 459,
+   "order_id": 294,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 460,
+   "discount_amount": 60,
+   "return_amount": 0
+  },
+  {
+   "id": 460,
+   "order_id": 295,
+   "product_id": 5,
+   "quantity": 1,
+   "unit_price": 26550,
+   "discount_amount": 2260,
+   "return_amount": 0
+  },
+  {
+   "id": 461,
+   "order_id": 295,
+   "product_id": 24,
+   "quantity": 1,
+   "unit_price": 3090,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 462,
+   "order_id": 295,
+   "product_id": 16,
+   "quantity": 1,
+   "unit_price": 12340,
+   "discount_amount": 1560,
+   "return_amount": 0
+  },
+  {
+   "id": 463,
+   "order_id": 295,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9290,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 464,
+   "order_id": 296,
+   "product_id": 16,
+   "quantity": 2,
+   "unit_price": 12100,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 465,
+   "order_id": 297,
+   "product_id": 1,
+   "quantity": 2,
+   "unit_price": 19300,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 466,
+   "order_id": 297,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13980,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 467,
+   "order_id": 298,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1330,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 468,
+   "order_id": 299,
+   "product_id": 4,
+   "quantity": 2,
+   "unit_price": 13580,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 469,
+   "order_id": 300,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 360,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 470,
+   "order_id": 301,
+   "product_id": 5,
+   "quantity": 1,
+   "unit_price": 26500,
+   "discount_amount": 2000,
+   "return_amount": 0
+  },
+  {
+   "id": 471,
+   "order_id": 302,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9830,
+   "discount_amount": 0,
+   "return_amount": 4920
+  },
+  {
+   "id": 472,
+   "order_id": 303,
+   "product_id": 16,
+   "quantity": 1,
+   "unit_price": 12360,
+   "discount_amount": 1430,
+   "return_amount": 0
+  },
+  {
+   "id": 473,
+   "order_id": 304,
+   "product_id": 5,
+   "quantity": 2,
+   "unit_price": 26960,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 474,
+   "order_id": 305,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 920,
+   "discount_amount": 110,
+   "return_amount": 0
+  },
+  {
+   "id": 475,
+   "order_id": 306,
+   "product_id": 2,
+   "quantity": 2,
+   "unit_price": 9480,
+   "discount_amount": 960,
+   "return_amount": 0
+  },
+  {
+   "id": 476,
+   "order_id": 307,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9570,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 477,
+   "order_id": 308,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 33050,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 478,
+   "order_id": 308,
+   "product_id": 14,
+   "quantity": 1,
+   "unit_price": 33220,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 479,
+   "order_id": 308,
+   "product_id": 17,
+   "quantity": 2,
+   "unit_price": 11250,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 480,
+   "order_id": 309,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 481,
+   "order_id": 310,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 360,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 482,
+   "order_id": 310,
+   "product_id": 12,
+   "quantity": 2,
+   "unit_price": 39020,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 483,
+   "order_id": 310,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 2560,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 484,
+   "order_id": 311,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13540,
+   "discount_amount": 1040,
+   "return_amount": 0
+  },
+  {
+   "id": 485,
+   "order_id": 312,
+   "product_id": 2,
+   "quantity": 3,
+   "unit_price": 9870,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 486,
+   "order_id": 313,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 18290,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 487,
+   "order_id": 313,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 860,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 488,
+   "order_id": 313,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 2580,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 489,
+   "order_id": 314,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 2400,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 490,
+   "order_id": 314,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 910,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 491,
+   "order_id": 315,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13570,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 492,
+   "order_id": 316,
+   "product_id": 11,
+   "quantity": 2,
+   "unit_price": 8920,
+   "discount_amount": 1400,
+   "return_amount": 0
+  },
+  {
+   "id": 493,
+   "order_id": 317,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13750,
+   "discount_amount": 1150,
+   "return_amount": 0
+  },
+  {
+   "id": 494,
+   "order_id": 318,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 440,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 495,
+   "order_id": 319,
+   "product_id": 6,
+   "quantity": 2,
+   "unit_price": 34000,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 496,
+   "order_id": 319,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 2420,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 497,
+   "order_id": 320,
+   "product_id": 10,
+   "quantity": 1,
+   "unit_price": 17580,
+   "discount_amount": 1910,
+   "return_amount": 0
+  },
+  {
+   "id": 498,
+   "order_id": 321,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 440,
+   "discount_amount": 30,
+   "return_amount": 0
+  },
+  {
+   "id": 499,
+   "order_id": 322,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 500,
+   "order_id": 323,
+   "product_id": 2,
+   "quantity": 2,
+   "unit_price": 9660,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 501,
+   "order_id": 323,
+   "product_id": 9,
+   "quantity": 1,
+   "unit_price": 28040,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 502,
+   "order_id": 324,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1250,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 503,
+   "order_id": 324,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 19250,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 504,
+   "order_id": 325,
+   "product_id": 17,
+   "quantity": 1,
+   "unit_price": 11050,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 505,
+   "order_id": 326,
+   "product_id": 14,
+   "quantity": 1,
+   "unit_price": 31560,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 506,
+   "order_id": 327,
+   "product_id": 14,
+   "quantity": 3,
+   "unit_price": 32550,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 507,
+   "order_id": 328,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 1260,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 508,
+   "order_id": 328,
+   "product_id": 21,
+   "quantity": 1,
+   "unit_price": 460,
+   "discount_amount": 0,
+   "return_amount": 230
+  },
+  {
+   "id": 509,
+   "order_id": 328,
+   "product_id": 14,
+   "quantity": 1,
+   "unit_price": 31490,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 510,
+   "order_id": 329,
+   "product_id": 24,
+   "quantity": 1,
+   "unit_price": 3120,
+   "discount_amount": 250,
+   "return_amount": 0
+  },
+  {
+   "id": 511,
+   "order_id": 330,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9830,
+   "discount_amount": 560,
+   "return_amount": 9270
+  },
+  {
+   "id": 512,
+   "order_id": 331,
+   "product_id": 24,
+   "quantity": 1,
+   "unit_price": 3130,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 513,
+   "order_id": 332,
+   "product_id": 20,
+   "quantity": 2,
+   "unit_price": 360,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 514,
+   "order_id": 333,
+   "product_id": 18,
+   "quantity": 2,
+   "unit_price": 5380,
+   "discount_amount": 1250,
+   "return_amount": 0
+  },
+  {
+   "id": 515,
+   "order_id": 334,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 350,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 516,
+   "order_id": 335,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 340,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 517,
+   "order_id": 335,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 9330,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 518,
+   "order_id": 335,
+   "product_id": 24,
+   "quantity": 1,
+   "unit_price": 3100,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 519,
+   "order_id": 335,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 18670,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 520,
+   "order_id": 336,
+   "product_id": 8,
+   "quantity": 1,
+   "unit_price": 23550,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 521,
+   "order_id": 336,
+   "product_id": 12,
+   "quantity": 1,
+   "unit_price": 38600,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 522,
+   "order_id": 337,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 18330,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 523,
+   "order_id": 338,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 8640,
+   "discount_amount": 720,
+   "return_amount": 0
+  },
+  {
+   "id": 524,
+   "order_id": 339,
+   "product_id": 11,
+   "quantity": 1,
+   "unit_price": 8870,
+   "discount_amount": 820,
+   "return_amount": 0
+  },
+  {
+   "id": 525,
+   "order_id": 340,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 33100,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 526,
+   "order_id": 341,
+   "product_id": 19,
+   "quantity": 1,
+   "unit_price": 870,
+   "discount_amount": 90,
+   "return_amount": 0
+  },
+  {
+   "id": 527,
+   "order_id": 341,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 18810,
+   "discount_amount": 0,
+   "return_amount": 0
+  },
+  {
+   "id": 528,
+   "order_id": 342,
+   "product_id": 4,
+   "quantity": 1,
+   "unit_price": 13170,
+   "discount_amount": 0,
+   "return_amount": 0
+  }
+ ]
+}

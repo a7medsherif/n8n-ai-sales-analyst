@@ -1,0 +1,183 @@
+{
+  "name": "01 - Index company documents (Madar Electronics)",
+  "nodes": [
+    {
+      "id": "bbbf7e30-44a4-4ad7-b113-7fd5851be520",
+      "name": "When clicking Execute workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "0f3c9673-8485-4681-bede-0f582a7e0bb6",
+      "name": "Load RAG documents",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// The 3 Madar Electronics knowledge documents, embedded so the workflow\n// needs no file paths. Edit the text here (and in rag/*.md) to update a document,\n// then delete its old chunks in Supabase before re-running (see n8n/README.md).\nconst documents = [\n  {\n    \"document_name\": \"Company and Products Overview\",\n    \"updated_date\": \"2026-12-01\",\n    \"source_file\": \"rag/01_company_overview.md\",\n    \"text\": \"# Madar Electronics - Company and Products Overview\\n\\nDocument: Company and Products Overview\\nLast updated: 2026-12-01\\n\\n## Who is Madar Electronics?\\n\\nMadar Electronics is a fictional Egyptian retailer of electronics and home appliances, selling through its branches and its online store. The company was founded to offer genuine devices with a local warranty and fast after-sales service inside Egypt. All company transactions are in Egyptian Pounds (EGP).\\n\\n## Branches and sales channels\\n\\nMadar Electronics sells through two channels: branches and the online store. The company has four branches: Nasr City Branch, Mohandessin Branch, Alexandria Branch, and Mansoura Branch. The online store serves all Egyptian governorates with home delivery. Branches are open from 10 AM to 11 PM, seven days a week.\\n\\n## Product categories\\n\\nThe company sells six main product categories: Mobiles, Laptops, TVs, Home Appliances, Audio, and Accessories. Mobiles include brands such as Samsung, Xiaomi, Apple, and Oppo. Laptops include brands such as Lenovo, HP, Apple, and Dell. Home Appliances include refrigerators, washing machines, air conditioners, and microwaves. Accessories include chargers, cases, cables, mice, keyboards, and external hard drives.\\n\\n## Warranty and after-sales service\\n\\nAll large appliances at Madar Electronics carry a local warranty of at least one year, and mobiles carry a one-year agent warranty. The company provides repairs at its main branches and genuine spare parts during the warranty period. Small accessories carry a 30-day replacement warranty against manufacturing defects.\\n\\n## Delivery\\n\\nDelivery inside Cairo and Giza takes 24 hours for online-store orders, and two to four business days for other governorates. Delivery is free for orders over EGP 5,000, and costs EGP 75 for smaller orders. Large appliances such as refrigerators and air conditioners include free basic installation within branch coverage areas.\\n\\n## Payment methods\\n\\nMadar Electronics accepts cash, bank cards, e-wallets, and cash on delivery for online-store orders. Installments over 6 or 12 months are available with participating banks' credit cards on devices worth more than EGP 10,000.\\n\"\n  },\n  {\n    \"document_name\": \"Sales and Returns Policy\",\n    \"updated_date\": \"2026-12-01\",\n    \"source_file\": \"rag/02_sales_returns_policy.md\",\n    \"text\": \"# Madar Electronics - Sales and Returns Policy\\n\\nDocument: Sales and Returns Policy\\nLast updated: 2026-12-01\\n\\n## Sales and pricing policy\\n\\nAll prices at Madar Electronics are in Egyptian Pounds (EGP). The price shown at purchase time is the price the order is calculated with, and later product price changes do not affect previous orders. Discounts and offers are applied when the order is created and appear on the customer's invoice. No additional tax is charged to the customer on top of the advertised price in this project.\\n\\n## Order cancellation\\n\\nA customer may cancel an order before shipping, or before branch pickup, at no charge. A cancelled order is not counted in company sales and does not deduct from product stock. After the customer receives the product, the order is no longer cancelled; it is treated as a return under the returns policy.\\n\\n## Returns and exchange policy\\n\\nA customer may return or exchange a product within 14 days of delivery, provided the product is in its original condition with all accessories and packaging. If a manufacturing defect appears within the first 30 days, the product is immediately replaced with a new one or fully refunded, at the customer's choice. Small accessories such as cases and cables are exchanged for manufacturing defects only within 30 days and are not returned after opening unless there is a manufacturing defect.\\n\\n## Refunding the returns value\\n\\nThe returns value is refunded via the original payment method within 3 to 7 business days of the company receiving and inspecting the product. In sales reports, the returns value is deducted from the original order the customer bought from, so net sales reflect what actually stayed with the company. The original delivery fee is refunded only if the return reason is a manufacturing defect or a company error.\\n\\n## Cases where returns are not accepted\\n\\nReturns are not accepted for products damaged, broken, or misused by the customer, or for products missing accessories. Devices whose seals were opened and activated, such as mobiles and laptops, are returned only for a manufacturing defect within 30 days. Products sold in a final clearance, announced as such at purchase time, are neither returned nor exchanged.\\n\\n## Complaints and customer service\\n\\nMadar Electronics receives complaints through its four branches, its online store, and its customer service center. Returns and warranty complaints are reviewed within two business days at most, and the customer is informed of the inspection result and the refund date if any.\\n\"\n  },\n  {\n    \"document_name\": \"Metrics Dictionary and Sales Definitions\",\n    \"updated_date\": \"2026-12-01\",\n    \"source_file\": \"rag/03_metrics_dictionary.md\",\n    \"text\": \"# Madar Electronics - Sales Metrics Dictionary and Definitions\\n\\nDocument: Metrics Dictionary and Sales Definitions\\nLast updated: 2026-12-01\\n\\n## General calculation rules\\n\\nAll amounts are in Egyptian Pounds (EGP) with no tax. The reporting timezone is Africa/Cairo. The sale date is the order creation date. Cancelled orders are completely excluded from all sales metrics and order counts. The returns value is deducted from the original order where the purchase happened. The selling price used in calculations is the unit price at sale time stored in the order items, not the product's current price.\\n\\n## Gross sales\\n\\nGross sales are the sum of each item's quantity multiplied by its unit price at sale time, for counted orders only (that is, non-cancelled orders), before deducting any discounts or returns.\\n\\n## Net sales\\n\\nNet sales equal gross sales minus total discounts minus total returns value, all with no tax. Net sales are the main figure the company relies on in performance reports and in comparisons between periods, channels, products, and customers.\\n\\n## Counted order count\\n\\nThe counted order count is the number of non-cancelled orders inside the requested period. Each order counts once, no matter how many items it contains.\\n\\n## Average order value\\n\\nAverage order value equals net sales divided by the counted order count in the same period. If there are no counted orders in the period, average order value is zero and it should be stated that there were no sales in the period.\\n\\n## Sales growth\\n\\nSales growth between two periods equals the difference between current-period net sales and previous-period net sales, divided by previous-period net sales, multiplied by 100, shown as a percentage. If previous-period sales are zero, the growth percentage cannot be calculated with this formula and that must be stated instead of showing a number.\\n\\n## Sales channel share\\n\\nA sales channel's share equals the channel's net sales divided by total net sales in the same period, multiplied by 100. The two sales channels at Madar Electronics are branches and the online store.\\n\\n## Returns value\\n\\nThe returns value is the sum of returned item values from counted orders inside the period, deducted from the original orders. The returns percentage equals the returns value divided by gross sales, multiplied by 100.\\n\\n## Time period definitions\\n\\n\\\"Last month\\\" means the last full calendar month before the current month. \\\"Last two full months\\\" means the last two completed calendar months. Whenever a number is stated, the period start date, end date, and currency must be stated. If the current period is incomplete, such as the running month, it must be flagged as a partial period before comparing it with a full period. Weeks in the weekly trend start on Monday.\\n\\n## Answer limits\\n\\nIf no data supports a question, it must be stated that the information is not available in company data instead of inventing an answer. Having no sales in a period does not mean the database connection failed, and the two cases must be distinguished. Data tools are read-only, and no data may be deleted or modified based on a chat request.\\n\"\n  }\n];\nreturn documents.map(d => ({ json: d }));\n"
+      }
+    },
+    {
+      "id": "101f4204-4000-4956-8fd4-104381b8b0a2",
+      "name": "Supabase Vector Store",
+      "type": "@n8n/n8n-nodes-langchain.vectorStoreSupabase",
+      "typeVersion": 1.3,
+      "position": [
+        520,
+        0
+      ],
+      "parameters": {
+        "mode": "insert",
+        "tableName": {
+          "__rl": true,
+          "mode": "list",
+          "value": "documents",
+          "cachedResultName": "documents"
+        },
+        "options": {
+          "queryName": "match_documents"
+        }
+      },
+      "credentials": {
+        "supabaseApi": {
+          "name": "Supabase account (create in n8n)"
+        }
+      }
+    },
+    {
+      "id": "b057f0fa-f1e6-4d4f-95e3-8c7fc3f572e3",
+      "name": "Default Data Loader",
+      "type": "@n8n/n8n-nodes-langchain.documentDefaultDataLoader",
+      "typeVersion": 1.1,
+      "position": [
+        520,
+        220
+      ],
+      "parameters": {
+        "jsonMode": "expressionData",
+        "jsonData": "={{ $json.text }}",
+        "options": {
+          "metadata": {
+            "metadataValues": [
+              {
+                "name": "document_name",
+                "value": "={{ $json.document_name }}"
+              },
+              {
+                "name": "updated_date",
+                "value": "={{ $json.updated_date }}"
+              },
+              {
+                "name": "source_file",
+                "value": "={{ $json.source_file }}"
+              }
+            ]
+          }
+        },
+        "textSplittingMode": "custom"
+      }
+    },
+    {
+      "id": "2760bf30-1b70-4348-b8a4-142c28d97f83",
+      "name": "Recursive Character Text Splitter",
+      "type": "@n8n/n8n-nodes-langchain.textSplitterRecursiveCharacterTextSplitter",
+      "typeVersion": 1,
+      "position": [
+        300,
+        420
+      ],
+      "parameters": {
+        "chunkSize": 800,
+        "chunkOverlap": 120,
+        "options": {}
+      }
+    },
+    {
+      "id": "1e8cb314-ab49-4282-9ae0-5a294a2d0ae2",
+      "name": "Embeddings Google Gemini",
+      "type": "@n8n/n8n-nodes-langchain.embeddingsGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        740,
+        220
+      ],
+      "parameters": {
+        "modelName": "models/gemini-embedding-001"
+      },
+      "credentials": {
+        "googlePalmApi": {
+          "name": "Google Gemini account (create in n8n)"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Load RAG documents",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Load RAG documents": {
+      "main": [
+        [
+          {
+            "node": "Supabase Vector Store",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Default Data Loader": {
+      "ai_document": [
+        [
+          {
+            "node": "Supabase Vector Store",
+            "type": "ai_document",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Recursive Character Text Splitter": {
+      "ai_textSplitter": [
+        [
+          {
+            "node": "Default Data Loader",
+            "type": "ai_textSplitter",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings Google Gemini": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Supabase Vector Store",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

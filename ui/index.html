@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Madar Electronics - Sales System</title>
+<style>
+  :root { --ink:#1c2733; --muted:#64748b; --line:#e2e8f0; --accent:#0f766e; --bg:#f8fafc; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
+  header { background:#fff; border-bottom:1px solid var(--line); padding:20px 28px; }
+  header h1 { margin:0; font-size:22px; }
+  header p { margin:4px 0 0; color:var(--muted); font-size:14px; }
+  main { max-width:980px; margin:0 auto; padding:24px 20px 48px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px; margin-bottom:20px; }
+  .card h2 { margin:0 0 14px; font-size:17px; }
+  label { display:block; font-size:13px; color:var(--muted); margin:10px 0 4px; }
+  input, select { width:100%; padding:9px 11px; border:1px solid var(--line); border-radius:8px; font-size:14px; background:#fff; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:640px){ .row{grid-template-columns:1fr;} }
+  button { margin-top:16px; background:var(--accent); color:#fff; border:0; border-radius:8px;
+           padding:10px 18px; font-size:14px; font-weight:600; cursor:pointer; }
+  button:disabled { opacity:.55; cursor:wait; }
+  .tabs { display:flex; gap:8px; margin-bottom:20px; flex-wrap:wrap; }
+  .tabs button { margin:0; background:#fff; color:var(--ink); border:1px solid var(--line); }
+  .tabs button.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.04em; }
+  .msg { margin-top:14px; font-size:14px; padding:10px 12px; border-radius:8px; display:none; }
+  .msg.ok { display:block; background:#ecfdf5; color:#065f46; }
+  .msg.err { display:block; background:#fef2f2; color:#991b1b; }
+  .hint { font-size:13px; color:var(--muted); margin-top:8px; line-height:1.5; }
+  .hidden { display:none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Madar Electronics</h1>
+  <p>Simple sales system - customers, products and orders in Supabase. Amounts in EGP.</p>
+</header>
+<main>
+
+  <section class="card" id="connectCard">
+    <h2>Connect to Supabase</h2>
+    <label for="projectUrl">Project URL</label>
+    <input id="projectUrl" placeholder="https://your-project.supabase.co" autocomplete="off">
+    <label for="anonKey">Publishable (anon) key</label>
+    <input id="anonKey" type="password" placeholder="Paste the publishable / anon key - never the secret key" autocomplete="off">
+    <button id="connectBtn">Connect</button>
+    <p class="hint">Both values are in Supabase under Project Settings, then API.
+      They are stored only in this browser (localStorage), never sent anywhere except your Supabase project.
+      Run <strong>sql/06_ui_access.sql</strong> once in the SQL Editor first.</p>
+    <div class="msg" id="connectMsg"></div>
+  </section>
+
+  <div id="app" class="hidden">
+    <nav class="tabs">
+      <button data-tab="orders" class="active">Orders</button>
+      <button data-tab="customers">Customers</button>
+      <button data-tab="products">Products</button>
+    </nav>
+
+    <section class="card" data-panel="orders">
+      <h2>Add a new order</h2>
+      <div class="row">
+        <div><label for="orderCustomer">Customer</label><select id="orderCustomer"></select></div>
+        <div><label for="orderProduct">Product</label><select id="orderProduct"></select></div>
+      </div>
+      <div class="row">
+        <div><label for="orderQty">Quantity</label><input id="orderQty" type="number" min="1" value="1"></div>
+        <div><label for="orderDate">Order date</label><input id="orderDate" type="date"></div>
+      </div>
+      <div class="row">
+        <div><label for="orderChannel">Channel</label>
+          <select id="orderChannel"><option value="online">Online</option><option value="branch">Branch</option></select></div>
+        <div id="branchWrap" class="hidden"><label for="orderBranch">Branch</label>
+          <select id="orderBranch">
+            <option>Nasr City Branch</option><option>Mohandessin Branch</option>
+            <option>Alexandria Branch</option><option>Mansoura Branch</option>
+          </select></div>
+      </div>
+      <button id="addOrderBtn">Add order</button>
+      <p class="hint">The order is saved with the product's current price as the historical
+        unit price. Ask the AI agent about that month afterwards - the answer changes.</p>
+      <div class="msg" id="orderMsg"></div>
+      <h2 style="margin-top:26px">Latest orders</h2>
+      <table><thead><tr><th>ID</th><th>Date</th><th>Customer</th><th>Order details</th><th>Channel</th><th>Status</th></tr></thead>
+      <tbody id="ordersBody"></tbody></table>
+    </section>
+
+    <section class="card hidden" data-panel="customers">
+      <h2>Add a customer</h2>
+      <div class="row">
+        <div><label for="custName">Full name</label><input id="custName" placeholder="Full name"></div>
+        <div><label for="custCity">City</label><input id="custCity" placeholder="City"></div>
+      </div>
+      <div class="row">
+        <div><label for="custEmail">Email</label><input id="custEmail" type="email" placeholder="name@example.com"></div>
+        <div><label for="custPhone">Phone</label><input id="custPhone" placeholder="01xxxxxxxxx"></div>
+      </div>
+      <button id="addCustomerBtn">Add customer</button>
+      <div class="msg" id="customerMsg"></div>
+      <h2 style="margin-top:26px">Customers</h2>
+      <table><thead><tr><th>ID</th><th>Name</th><th>City</th><th>Email</th></tr></thead>
+      <tbody id="customersBody"></tbody></table>
+    </section>
+
+    <section class="card hidden" data-panel="products">
+      <h2>Add a product</h2>
+      <div class="row">
+        <div><label for="prodSku">SKU</label><input id="prodSku" placeholder="SKU-025"></div>
+        <div><label for="prodName">Name</label><input id="prodName" placeholder="Product name"></div>
+      </div>
+      <div class="row">
+        <div><label for="prodCategory">Category</label><input id="prodCategory" placeholder="Category"></div>
+        <div><label for="prodPrice">Current price (EGP)</label><input id="prodPrice" type="number" min="0" step="0.01"></div>
+      </div>
+      <button id="addProductBtn">Add product</button>
+      <div class="msg" id="productMsg"></div>
+      <h2 style="margin-top:26px">Products</h2>
+      <table><thead><tr><th>SKU</th><th>Name</th><th>Category</th><th>Price (EGP)</th></tr></thead>
+      <tbody id="productsBody"></tbody></table>
+    </section>
+  </div>
+</main>
+
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+let base = "", key = "", customers = [], products = [];
+
+function showMsg(id, text, ok) {
+  const el = $(id); el.textContent = text;
+  el.className = "msg " + (ok ? "ok" : "err");
+}
+async function api(path, options = {}) {
+  const res = await fetch(base + "/rest/v1/" + path, {
+    ...options,
+    headers: { apikey: key, Authorization: "Bearer " + key,
+               "Content-Type": "application/json",
+               Prefer: "return=representation", ...(options.headers || {}) }
+  });
+  const text = await res.text();
+  let data = null; try { data = text ? JSON.parse(text) : null; } catch (e) { /* plain text */ }
+  if (!res.ok) throw new Error((data && (data.message || data.hint)) || text || ("HTTP " + res.status));
+  return data;
+}
+const esc = s => String(s ?? "").replace(/[&<>"']/g,
+  c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+const egp = n => Number(n).toLocaleString("en-US", { minimumFractionDigits: 2 });
+
+async function loadAll() {
+  customers = await api("customers?select=id,full_name,city,email&order=id.asc");
+  products  = await api("products?select=id,sku,name,category,current_price&order=id.asc");
+  const orders = await api("orders?select=id,order_date,channel,status,customer_id&order=id.desc&limit=20");
+  const items = await api("order_items?select=order_id,product_id,quantity,unit_price,discount_amount,return_amount&order_id=in.(" +
+    orders.map(o => o.id).join(",") + ")");
+  const productById = Object.fromEntries(products.map(p => [p.id, p.name]));
+  const detailsByOrder = {};
+  for (const it of items) {
+    const line = it.quantity + " x " + (productById[it.product_id] || it.product_id) +
+      " @ EGP " + egp(it.unit_price);
+    (detailsByOrder[it.order_id] = detailsByOrder[it.order_id] || []).push(line);
+  }
+  const nameById = Object.fromEntries(customers.map(c => [c.id, c.full_name]));
+
+  $("orderCustomer").innerHTML = customers.map(c =>
+    `<option value="${c.id}">${esc(c.full_name)} (${esc(c.city)})</option>`).join("");
+  $("orderProduct").innerHTML = products.map(p =>
+    `<option value="${p.id}">${esc(p.name)} - EGP ${egp(p.current_price)}</option>`).join("");
+  $("customersBody").innerHTML = customers.map(c =>
+    `<tr><td>${c.id}</td><td>${esc(c.full_name)}</td><td>${esc(c.city)}</td><td>${esc(c.email)}</td></tr>`).join("");
+  $("productsBody").innerHTML = products.map(p =>
+    `<tr><td>${esc(p.sku)}</td><td>${esc(p.name)}</td><td>${esc(p.category)}</td><td>${egp(p.current_price)}</td></tr>`).join("");
+  $("ordersBody").innerHTML = orders.map(o =>
+    `<tr><td>${o.id}</td><td>${esc(String(o.order_date).slice(0, 10))}</td>` +
+    `<td>${esc(nameById[o.customer_id] || o.customer_id)}</td>` +
+    `<td>${esc((detailsByOrder[o.id] || []).join("; "))}</td>` +
+    `<td>${esc(o.channel)}</td><td>${esc(o.status)}</td></tr>`).join("");
+}
+
+async function connect() {
+  base = $("projectUrl").value.trim().replace(/\/+$/, "");
+  key = $("anonKey").value.trim();
+  if (!base || !key) { showMsg("connectMsg", "Enter the project URL and the publishable key first.", false); return; }
+  $("connectBtn").disabled = true;
+  try {
+    await loadAll();
+    localStorage.setItem("madar_url", base);
+    localStorage.setItem("madar_key", key);
+    $("app").classList.remove("hidden");
+    showMsg("connectMsg", "Connected. Loaded " + customers.length + " customers and " + products.length + " products.", true);
+  } catch (e) {
+    showMsg("connectMsg", "Could not connect: " + e.message +
+      " - check the URL/key, and that sql/06_ui_access.sql has been run.", false);
+  } finally { $("connectBtn").disabled = false; }
+}
+
+$("connectBtn").addEventListener("click", connect);
+document.querySelectorAll(".tabs button").forEach(btn =>
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("active", b === btn));
+    document.querySelectorAll("[data-panel]").forEach(p =>
+      p.classList.toggle("hidden", p.dataset.panel !== btn.dataset.tab));
+  }));
+$("orderChannel").addEventListener("change", e =>
+  $("branchWrap").classList.toggle("hidden", e.target.value !== "branch"));
+
+$("addOrderBtn").addEventListener("click", async () => {
+  const product = products.find(p => p.id === Number($("orderProduct").value));
+  const qty = Number($("orderQty").value);
+  const channel = $("orderChannel").value;
+  if (!product || !(qty > 0) || !$("orderDate").value) {
+    showMsg("orderMsg", "Choose a customer, a product, a quantity and a date.", false); return;
+  }
+  $("addOrderBtn").disabled = true;
+  try {
+    const [order] = await api("orders", { method: "POST", body: JSON.stringify({
+      customer_id: Number($("orderCustomer").value),
+      order_date: $("orderDate").value + "T12:00:00+02:00",
+      status: "completed", channel,
+      branch: channel === "branch" ? $("orderBranch").value : null
+    })});
+    await api("order_items", { method: "POST", body: JSON.stringify({
+      order_id: order.id, product_id: product.id, quantity: qty,
+      unit_price: product.current_price, discount_amount: 0, return_amount: 0
+    })});
+    showMsg("orderMsg", "Order #" + order.id + " added: " + qty + " x " + product.name +
+      " = EGP " + egp(qty * product.current_price) + ". Now ask the AI agent about that month.", true);
+    await loadAll();
+  } catch (e) { showMsg("orderMsg", "Could not add the order: " + e.message, false); }
+  finally { $("addOrderBtn").disabled = false; }
+});
+
+$("addCustomerBtn").addEventListener("click", async () => {
+  try {
+    const [c] = await api("customers", { method: "POST", body: JSON.stringify({
+      full_name: $("custName").value.trim(), city: $("custCity").value.trim(),
+      email: $("custEmail").value.trim() || null, phone: $("custPhone").value.trim() || null
+    })});
+    showMsg("customerMsg", "Customer added: " + c.full_name + " (#" + c.id + ").", true);
+    await loadAll();
+  } catch (e) { showMsg("customerMsg", "Could not add the customer: " + e.message, false); }
+});
+
+$("addProductBtn").addEventListener("click", async () => {
+  try {
+    const [p] = await api("products", { method: "POST", body: JSON.stringify({
+      sku: $("prodSku").value.trim(), name: $("prodName").value.trim(),
+      category: $("prodCategory").value.trim(), current_price: Number($("prodPrice").value)
+    })});
+    showMsg("productMsg", "Product added: " + p.name + " (" + p.sku + ").", true);
+    await loadAll();
+  } catch (e) { showMsg("productMsg", "Could not add the product: " + e.message, false); }
+});
+
+// Restore a previous connection on this browser.
+$("projectUrl").value = localStorage.getItem("madar_url") || "";
+$("anonKey").value = localStorage.getItem("madar_key") || "";
+$("orderDate").value = new Date().toISOString().slice(0, 10);
+if ($("projectUrl").value && $("anonKey").value) connect();
+</script>
+</body>
+</html>
